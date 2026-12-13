@@ -24,7 +24,22 @@ type ARouteExtractedData = {
 
 }
 
-function generateMatrix(dataStr: string): TimeInput[][] {
+function replaceDelimiter(dataStr: string) {
+  const len = dataStr.length;
+  let newDataStr: string = "";
+
+  for (let i = 0; i < len; i++) {
+    if (dataStr[i] === ":") {
+      newDataStr += ".";
+    } else {
+      newDataStr += dataStr[i];
+    }
+  }
+  return newDataStr;
+}
+
+function generateMatrix(data: string): TimeInput[][] {
+  const dataStr = replaceDelimiter(data);
   /*
        Takes in data string extracted from the PDF 
        and, for each station, returns all times of departures in the given direction.

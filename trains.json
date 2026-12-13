@@ -14,11 +14,11 @@
       },
       {
         "station": "stepojevac",
-        "time": 5.54
+        "time": 5.53
       },
       {
         "station": "leskovac kolubarski",
-        "time": 5.57
+        "time": 5.56
       },
       {
         "station": "veliki borak",
@@ -34,19 +34,19 @@
       },
       {
         "station": "bela reka",
-        "time": 6.17
+        "time": 6.16
       },
       {
         "station": "resnik",
-        "time": 6.3
+        "time": 6.26
       },
       {
         "station": "kijevo",
-        "time": 6.33
+        "time": 6.3
       },
       {
         "station": "knezevac",
-        "time": 6.35
+        "time": 6.33
       },
       {
         "station": "rakovica",
@@ -54,27 +54,27 @@
       },
       {
         "station": "karadjordjev park",
-        "time": 6.47
+        "time": 6.49
       },
       {
         "station": "vukov spomenik",
-        "time": 6.51
+        "time": 6.52
       },
       {
         "station": "pancevacki most",
-        "time": 6.54
+        "time": 6.56
       },
       {
         "station": "krnjaca most",
-        "time": 6.58
+        "time": 7
       },
       {
         "station": "krnjaca ukr",
-        "time": 7.01
+        "time": 7.02
       },
       {
         "station": "sebes",
-        "time": 7.04
+        "time": 7.05
       },
       {
         "station": "ovca",
@@ -89,15 +89,11 @@
     "itinerary": [
       {
         "station": "zemun",
-        "time": 4.1
+        "time": 4.09
       },
       {
         "station": "tosin bunar",
         "time": 4.13
-      },
-      {
-        "station": "novi beograd",
-        "time": 4.15
       },
       {
         "station": "beograd centar",
@@ -105,47 +101,47 @@
       },
       {
         "station": "rakovica",
-        "time": 4.29
+        "time": 4.31
       },
       {
         "station": "knezevac",
-        "time": 4.32
-      },
-      {
-        "station": "kijevo",
         "time": 4.34
       },
       {
+        "station": "kijevo",
+        "time": 4.36
+      },
+      {
         "station": "resnik",
-        "time": 4.37
+        "time": 4.4
       },
       {
         "station": "bela reka",
-        "time": 4.47
+        "time": 4.48
       },
       {
         "station": "barajevo centar",
-        "time": 4.55
+        "time": 4.57
       },
       {
         "station": "veliki borak",
-        "time": 5
+        "time": 5.02
       },
       {
         "station": "leskovac kolubarski",
-        "time": 5.03
+        "time": 5.06
       },
       {
         "station": "stepojevac",
-        "time": 5.07
+        "time": 5.1
       },
       {
         "station": "vreoci",
-        "time": 5.14
+        "time": 5.16
       },
       {
         "station": "lazarevac",
-        "time": 5.2
+        "time": 5.22
       }
     ]
   },
@@ -164,67 +160,67 @@
       },
       {
         "station": "stepojevac",
-        "time": 6.09
+        "time": 6.07
       },
       {
         "station": "leskovac kolubarski",
-        "time": 6.12
+        "time": 6.1
       },
       {
         "station": "veliki borak",
-        "time": 6.16
+        "time": 6.15
       },
       {
         "station": "barajevo centar",
-        "time": 6.21
+        "time": 6.2
       },
       {
         "station": "bela reka",
-        "time": 6.31
+        "time": 6.28
       },
       {
         "station": "resnik",
-        "time": 6.59
+        "time": 6.4
       },
       {
         "station": "kijevo",
-        "time": 7.02
+        "time": 6.43
       },
       {
         "station": "knezevac",
-        "time": 7.04
+        "time": 6.45
       },
       {
         "station": "rakovica",
-        "time": 7.07
+        "time": 6.49
       },
       {
         "station": "karadjordjev park",
-        "time": 7.15
+        "time": 6.58
       },
       {
         "station": "vukov spomenik",
-        "time": 7.18
+        "time": 7.01
       },
       {
         "station": "pancevacki most",
-        "time": 7.21
+        "time": 7.04
       },
       {
         "station": "krnjaca most",
-        "time": 7.25
+        "time": 7.07
       },
       {
         "station": "krnjaca ukr",
-        "time": 7.27
+        "time": 7.09
       },
       {
         "station": "sebes",
-        "time": 7.3
+        "time": 7.12
       },
       {
         "station": "ovca",
-        "time": 7.33
+        "time": 7.14
       }
     ]
   },
@@ -235,79 +231,79 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 5.5
+        "time": 5.25
       },
       {
         "station": "sebes",
-        "time": 5.54
+        "time": 5.28
       },
       {
         "station": "krnjaca ukr",
-        "time": 5.58
+        "time": 5.31
       },
       {
         "station": "krnjaca most",
-        "time": 6
+        "time": 5.34
       },
       {
         "station": "pancevacki most",
-        "time": 6.06
+        "time": 5.38
       },
       {
         "station": "vukov spomenik",
-        "time": 6.09
+        "time": 5.41
       },
       {
         "station": "karadjordjev park",
-        "time": 6.12
+        "time": 5.45
       },
       {
         "station": "rakovica",
-        "time": 6.21
+        "time": 5.54
       },
       {
         "station": "knezevac",
-        "time": 6.24
+        "time": 5.58
       },
       {
         "station": "kijevo",
-        "time": 6.26
+        "time": 6
       },
       {
         "station": "resnik",
-        "time": 6.29
+        "time": 6.04
       },
       {
         "station": "bela reka",
-        "time": 6.48
+        "time": 6.11
       },
       {
         "station": "barajevo ukr",
-        "time": 6.59
+        "time": 6.4
       },
       {
         "station": "barajevo centar",
-        "time": 7.02
+        "time": 6.43
       },
       {
         "station": "veliki borak",
-        "time": 7.07
+        "time": 6.53
       },
       {
         "station": "leskovac kolubarski",
-        "time": 7.1
+        "time": 6.58
       },
       {
         "station": "stepojevac",
-        "time": 7.13
+        "time": 7.01
       },
       {
         "station": "vreoci",
-        "time": 7.27
+        "time": 7.07
       },
       {
         "station": "lazarevac",
-        "time": 7.33
+        "time": 7.2
       }
     ]
   },
@@ -318,31 +314,31 @@
     "itinerary": [
       {
         "station": "lazarevac",
-        "time": 7.52
+        "time": 7.5
       },
       {
         "station": "vreoci",
-        "time": 7.58
+        "time": 7.56
       },
       {
         "station": "stepojevac",
-        "time": 8.09
-      },
-      {
-        "station": "leskovac kolubarski",
         "time": 8.11
       },
       {
+        "station": "leskovac kolubarski",
+        "time": 8.14
+      },
+      {
         "station": "veliki borak",
-        "time": 8.15
+        "time": 8.19
       },
       {
         "station": "barajevo centar",
-        "time": 8.2
+        "time": 8.25
       },
       {
         "station": "bela reka",
-        "time": 8.29
+        "time": 8.34
       },
       {
         "station": "resnik",
@@ -350,43 +346,43 @@
       },
       {
         "station": "kijevo",
-        "time": 8.47
+        "time": 8.46
       },
       {
         "station": "knezevac",
-        "time": 8.5
+        "time": 8.47
       },
       {
         "station": "rakovica",
-        "time": 8.54
+        "time": 8.52
       },
       {
         "station": "karadjordjev park",
-        "time": 9.02
+        "time": 9.01
       },
       {
         "station": "vukov spomenik",
-        "time": 9.06
+        "time": 9.04
       },
       {
         "station": "pancevacki most",
-        "time": 9.1
+        "time": 9.06
       },
       {
         "station": "krnjaca most",
-        "time": 9.14
+        "time": 9.1
       },
       {
         "station": "krnjaca ukr",
-        "time": 9.17
+        "time": 9.12
       },
       {
         "station": "sebes",
-        "time": 9.2
+        "time": 9.14
       },
       {
         "station": "ovca",
-        "time": 9.23
+        "time": 9.17
       }
     ]
   },
@@ -397,75 +393,75 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 7.48
+        "time": 7.42
       },
       {
         "station": "sebes",
-        "time": 7.52
+        "time": 7.46
       },
       {
         "station": "krnjaca ukr",
-        "time": 7.55
+        "time": 7.49
       },
       {
         "station": "krnjaca most",
-        "time": 7.57
+        "time": 7.51
       },
       {
         "station": "pancevacki most",
-        "time": 8.02
+        "time": 7.55
       },
       {
         "station": "vukov spomenik",
-        "time": 8.05
+        "time": 7.59
       },
       {
         "station": "karadjordjev park",
-        "time": 8.08
+        "time": 8.02
       },
       {
         "station": "rakovica",
-        "time": 8.16
+        "time": 8.13
       },
       {
         "station": "knezevac",
-        "time": 8.19
+        "time": 8.16
       },
       {
         "station": "kijevo",
-        "time": 8.21
+        "time": 8.18
       },
       {
         "station": "resnik",
-        "time": 8.24
+        "time": 8.22
       },
       {
         "station": "bela reka",
-        "time": 8.33
+        "time": 8.29
       },
       {
         "station": "barajevo centar",
-        "time": 8.41
-      },
-      {
-        "station": "veliki borak",
         "time": 8.46
       },
       {
+        "station": "veliki borak",
+        "time": 8.52
+      },
+      {
         "station": "leskovac kolubarski",
-        "time": 8.49
+        "time": 8.56
       },
       {
         "station": "stepojevac",
-        "time": 8.53
+        "time": 8.59
       },
       {
         "station": "vreoci",
-        "time": 9
+        "time": 9.14
       },
       {
         "station": "lazarevac",
-        "time": 9.06
+        "time": 9.21
       }
     ]
   },
@@ -476,79 +472,79 @@
     "itinerary": [
       {
         "station": "lazarevac",
-        "time": 11.4
+        "time": 11.25
       },
       {
         "station": "vreoci",
-        "time": 11.47
+        "time": 11.31
       },
       {
         "station": "stepojevac",
-        "time": 11.54
+        "time": 11.47
       },
       {
         "station": "leskovac kolubarski",
-        "time": 11.57
+        "time": 11.51
       },
       {
         "station": "veliki borak",
-        "time": 12.01
+        "time": 11.56
       },
       {
         "station": "barajevo centar",
-        "time": 12.06
+        "time": 12.01
       },
       {
         "station": "barajevo ukr",
-        "time": 12.08
+        "time": 12.05
       },
       {
         "station": "bela reka",
-        "time": 12.16
+        "time": 12.13
       },
       {
         "station": "resnik",
-        "time": 12.25
+        "time": 12.21
       },
       {
         "station": "kijevo",
-        "time": 12.28
+        "time": 12.24
       },
       {
         "station": "knezevac",
-        "time": 12.3
+        "time": 12.26
       },
       {
         "station": "rakovica",
-        "time": 12.34
+        "time": 12.31
       },
       {
         "station": "karadjordjev park",
-        "time": 12.42
+        "time": 12.41
       },
       {
         "station": "vukov spomenik",
-        "time": 12.46
+        "time": 12.44
       },
       {
         "station": "pancevacki most",
-        "time": 12.49
+        "time": 12.47
       },
       {
         "station": "krnjaca most",
-        "time": 12.53
+        "time": 12.51
       },
       {
         "station": "krnjaca ukr",
-        "time": 12.56
+        "time": 12.53
       },
       {
         "station": "sebes",
-        "time": 12.59
+        "time": 12.55
       },
       {
         "station": "ovca",
-        "time": 13.02
+        "time": 12.58
       }
     ]
   },
@@ -559,75 +555,71 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 11.5
+        "time": 11.55
       },
       {
         "station": "sebes",
-        "time": 11.54
-      },
-      {
-        "station": "krnjaca ukr",
         "time": 11.58
       },
       {
+        "station": "krnjaca ukr",
+        "time": 12.01
+      },
+      {
         "station": "krnjaca most",
-        "time": 12
+        "time": 12.03
       },
       {
         "station": "pancevacki most",
-        "time": 12.05
-      },
-      {
-        "station": "vukov spomenik",
         "time": 12.08
       },
       {
-        "station": "karadjordjev park",
+        "station": "vukov spomenik",
         "time": 12.11
       },
       {
+        "station": "karadjordjev park",
+        "time": 12.14
+      },
+      {
         "station": "rakovica",
-        "time": 12.2
+        "time": 12.24
       },
       {
         "station": "knezevac",
-        "time": 12.23
-      },
-      {
-        "station": "kijevo",
-        "time": 12.25
-      },
-      {
-        "station": "resnik",
         "time": 12.28
       },
       {
+        "station": "kijevo",
+        "time": 12.3
+      },
+      {
+        "station": "resnik",
+        "time": 12.38
+      },
+      {
         "station": "bela reka",
-        "time": 12.4
+        "time": 12.47
       },
       {
         "station": "barajevo centar",
-        "time": 12.48
+        "time": 12.57
       },
       {
         "station": "veliki borak",
-        "time": 12.53
+        "time": 13.02
       },
       {
         "station": "leskovac kolubarski",
-        "time": 12.56
-      },
-      {
-        "station": "stepojevac",
-        "time": 13
+        "time": 13.06
       },
       {
         "station": "vreoci",
-        "time": 13.07
+        "time": 13.15
       },
       {
         "station": "lazarevac",
-        "time": 13.13
+        "time": 13.22
       }
     ]
   },
@@ -638,43 +630,43 @@
     "itinerary": [
       {
         "station": "lazarevac",
-        "time": 13.58
+        "time": 14.07
       },
       {
         "station": "vreoci",
-        "time": 14.09
+        "time": 14.14
       },
       {
         "station": "stepojevac",
-        "time": 14.16
+        "time": 14.2
       },
       {
         "station": "leskovac kolubarski",
-        "time": 14.19
-      },
-      {
-        "station": "veliki borak",
         "time": 14.23
       },
       {
-        "station": "barajevo centar",
+        "station": "veliki borak",
         "time": 14.28
       },
       {
+        "station": "barajevo centar",
+        "time": 14.33
+      },
+      {
         "station": "bela reka",
-        "time": 14.38
+        "time": 14.42
       },
       {
         "station": "resnik",
-        "time": 14.48
+        "time": 14.5
       },
       {
         "station": "kijevo",
-        "time": 14.52
+        "time": 14.54
       },
       {
         "station": "knezevac",
-        "time": 14.55
+        "time": 14.56
       },
       {
         "station": "rakovica",
@@ -683,18 +675,6 @@
       {
         "station": "beograd centar",
         "time": 15.1
-      },
-      {
-        "station": "novi beograd",
-        "time": 15.14
-      },
-      {
-        "station": "tosin bunar",
-        "time": 15.17
-      },
-      {
-        "station": "zemun",
-        "time": 15.2
       }
     ]
   },
@@ -705,31 +685,31 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 15.22
+        "time": 15.21
       },
       {
         "station": "sebes",
-        "time": 15.26
+        "time": 15.25
       },
       {
         "station": "krnjaca ukr",
-        "time": 15.3
+        "time": 15.28
       },
       {
         "station": "krnjaca most",
-        "time": 15.32
+        "time": 15.31
       },
       {
         "station": "pancevacki most",
-        "time": 15.37
+        "time": 15.35
       },
       {
         "station": "vukov spomenik",
-        "time": 15.4
+        "time": 15.38
       },
       {
         "station": "karadjordjev park",
-        "time": 15.43
+        "time": 15.42
       },
       {
         "station": "rakovica",
@@ -737,47 +717,39 @@
       },
       {
         "station": "knezevac",
-        "time": 15.55
+        "time": 15.56
       },
       {
         "station": "kijevo",
-        "time": 15.57
+        "time": 15.58
       },
       {
         "station": "resnik",
-        "time": 16
+        "time": 16.02
       },
       {
         "station": "bela reka",
-        "time": 16.12
-      },
-      {
-        "station": "barajevo ukr",
-        "time": 16.18
+        "time": 16.08
       },
       {
         "station": "barajevo centar",
-        "time": 16.2
+        "time": 16.29
       },
       {
         "station": "veliki borak",
-        "time": 16.25
+        "time": 16.35
       },
       {
         "station": "leskovac kolubarski",
-        "time": 16.28
-      },
-      {
-        "station": "stepojevac",
-        "time": 16.31
+        "time": 16.39
       },
       {
         "station": "vreoci",
-        "time": 16.37
+        "time": 16.48
       },
       {
         "station": "lazarevac",
-        "time": 16.43
+        "time": 16.54
       }
     ]
   },
@@ -788,75 +760,79 @@
     "itinerary": [
       {
         "station": "lazarevac",
-        "time": 17.05
+        "time": 17.1
       },
       {
         "station": "vreoci",
-        "time": 17.11
+        "time": 17.16
       },
       {
         "station": "stepojevac",
-        "time": 17.18
+        "time": 17.4
       },
       {
         "station": "leskovac kolubarski",
-        "time": 17.21
+        "time": 17.43
       },
       {
         "station": "veliki borak",
-        "time": 17.34
-      },
-      {
-        "station": "barajevo centar",
-        "time": 17.39
-      },
-      {
-        "station": "bela reka",
         "time": 17.48
       },
       {
+        "station": "barajevo centar",
+        "time": 17.54
+      },
+      {
+        "station": "barajevo ukr",
+        "time": 17.57
+      },
+      {
+        "station": "bela reka",
+        "time": 18.05
+      },
+      {
         "station": "resnik",
-        "time": 17.55
+        "time": 18.14
       },
       {
         "station": "kijevo",
-        "time": 17.58
+        "time": 18.17
       },
       {
         "station": "knezevac",
-        "time": 18
-      },
-      {
-        "station": "rakovica",
-        "time": 18.04
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 18.12
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 18.16
-      },
-      {
-        "station": "pancevacki most",
         "time": 18.19
       },
       {
+        "station": "rakovica",
+        "time": 18.24
+      },
+      {
+        "station": "karadjordjev park",
+        "time": 18.32
+      },
+      {
+        "station": "vukov spomenik",
+        "time": 18.35
+      },
+      {
+        "station": "pancevacki most",
+        "time": 18.38
+      },
+      {
         "station": "krnjaca most",
-        "time": 18.23
+        "time": 18.41
       },
       {
         "station": "krnjaca ukr",
-        "time": 18.26
+        "time": 18.43
       },
       {
         "station": "sebes",
-        "time": 18.29
+        "time": 18.46
       },
       {
         "station": "ovca",
-        "time": 18.32
+        "time": 18.48
       }
     ]
   },
@@ -866,64 +842,52 @@
     "serviceFrequency": "ed",
     "itinerary": [
       {
-        "station": "zemun",
-        "time": 16.16
-      },
-      {
-        "station": "tosin bunar",
+        "station": "beograd centar",
         "time": 16.2
       },
       {
-        "station": "novi beograd",
-        "time": 16.23
-      },
-      {
-        "station": "beograd centar",
-        "time": 16.27
-      },
-      {
         "station": "rakovica",
-        "time": 16.36
+        "time": 16.29
       },
       {
         "station": "knezevac",
-        "time": 16.39
+        "time": 16.33
       },
       {
         "station": "kijevo",
-        "time": 16.41
+        "time": 16.35
       },
       {
         "station": "resnik",
-        "time": 16.44
+        "time": 16.39
       },
       {
         "station": "bela reka",
-        "time": 16.54
+        "time": 16.47
       },
       {
         "station": "barajevo centar",
-        "time": 17.02
+        "time": 16.56
       },
       {
         "station": "veliki borak",
-        "time": 17.07
+        "time": 17.01
       },
       {
         "station": "leskovac kolubarski",
-        "time": 17.1
+        "time": 17.06
       },
       {
         "station": "stepojevac",
-        "time": 17.12
+        "time": 17.09
       },
       {
         "station": "vreoci",
-        "time": 17.26
+        "time": 17.2
       },
       {
         "station": "lazarevac",
-        "time": 17.32
+        "time": 17.26
       }
     ]
   },
@@ -934,35 +898,35 @@
     "itinerary": [
       {
         "station": "lazarevac",
-        "time": 18.52
+        "time": 19.02
       },
       {
         "station": "vreoci",
-        "time": 18.59
-      },
-      {
-        "station": "stepojevac",
-        "time": 19.06
-      },
-      {
-        "station": "leskovac kolubarski",
         "time": 19.09
       },
       {
-        "station": "veliki borak",
+        "station": "stepojevac",
         "time": 19.14
       },
       {
+        "station": "leskovac kolubarski",
+        "time": 19.17
+      },
+      {
+        "station": "veliki borak",
+        "time": 19.22
+      },
+      {
         "station": "barajevo centar",
-        "time": 19.19
+        "time": 19.28
       },
       {
         "station": "bela reka",
-        "time": 19.33
+        "time": 19.36
       },
       {
         "station": "resnik",
-        "time": 19.52
+        "time": 19.51
       },
       {
         "station": "kijevo",
@@ -974,23 +938,11 @@
       },
       {
         "station": "rakovica",
-        "time": 10.01
+        "time": 20.02
       },
       {
         "station": "beograd centar",
-        "time": 20.1
-      },
-      {
-        "station": "novi beograd",
-        "time": 20.14
-      },
-      {
-        "station": "tosin bunar",
-        "time": 20.17
-      },
-      {
-        "station": "zemun",
-        "time": 20.2
+        "time": 20.11
       }
     ]
   },
@@ -1001,43 +953,43 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 18.3
+        "time": 18.29
       },
       {
         "station": "sebes",
-        "time": 18.34
+        "time": 18.33
       },
       {
         "station": "krnjaca ukr",
-        "time": 18.38
+        "time": 18.36
       },
       {
         "station": "krnjaca most",
-        "time": 18.4
+        "time": 18.38
       },
       {
         "station": "pancevacki most",
-        "time": 18.45
+        "time": 18.43
       },
       {
         "station": "vukov spomenik",
-        "time": 18.48
+        "time": 18.46
       },
       {
         "station": "karadjordjev park",
-        "time": 18.51
+        "time": 18.5
       },
       {
         "station": "rakovica",
-        "time": 19
+        "time": 18.58
       },
       {
         "station": "knezevac",
-        "time": 19.03
+        "time": 19.02
       },
       {
         "station": "kijevo",
-        "time": 19.05
+        "time": 19.04
       },
       {
         "station": "resnik",
@@ -1045,35 +997,35 @@
       },
       {
         "station": "bela reka",
-        "time": 19.18
+        "time": 19.15
       },
       {
         "station": "barajevo ukr",
-        "time": 19.24
+        "time": 19.32
       },
       {
         "station": "barajevo centar",
-        "time": 19.26
-      },
-      {
-        "station": "veliki borak",
-        "time": 19.3
-      },
-      {
-        "station": "leskovac kolubarski",
-        "time": 19.33
-      },
-      {
-        "station": "stepojevac",
         "time": 19.36
       },
       {
+        "station": "veliki borak",
+        "time": 19.41
+      },
+      {
+        "station": "leskovac kolubarski",
+        "time": 19.45
+      },
+      {
+        "station": "stepojevac",
+        "time": 19.49
+      },
+      {
         "station": "vreoci",
-        "time": 19.48
+        "time": 19.55
       },
       {
         "station": "lazarevac",
-        "time": 19.54
+        "time": 20.01
       }
     ]
   },
@@ -1084,63 +1036,51 @@
     "itinerary": [
       {
         "station": "lazarevac",
-        "time": 20.29
+        "time": 20.3
       },
       {
         "station": "vreoci",
-        "time": 20.35
+        "time": 20.37
       },
       {
         "station": "stepojevac",
-        "time": 20.46
+        "time": 20.42
       },
       {
         "station": "leskovac kolubarski",
-        "time": 20.49
+        "time": 20.45
       },
       {
         "station": "veliki borak",
-        "time": 20.53
+        "time": 20.56
       },
       {
         "station": "barajevo centar",
-        "time": 20.58
+        "time": 21.02
       },
       {
         "station": "bela reka",
-        "time": 21.08
+        "time": 21.11
       },
       {
         "station": "resnik",
-        "time": 21.3
+        "time": 21.2
       },
       {
         "station": "kijevo",
-        "time": 21.33
+        "time": 21.24
       },
       {
         "station": "knezevac",
-        "time": 21.35
+        "time": 21.25
       },
       {
         "station": "rakovica",
-        "time": 21.39
+        "time": 21.3
       },
       {
         "station": "beograd centar",
-        "time": 21.48
-      },
-      {
-        "station": "novi beograd",
-        "time": 21.52
-      },
-      {
-        "station": "tosin bunar",
-        "time": 21.55
-      },
-      {
-        "station": "zemun",
-        "time": 21.58
+        "time": 21.39
       }
     ]
   },
@@ -1151,47 +1091,47 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 15.52
+        "time": 16.12
       },
       {
         "station": "sebes",
-        "time": 15.56
+        "time": 16.15
       },
       {
         "station": "krnjaca ukr",
-        "time": 16
+        "time": 16.18
       },
       {
         "station": "krnjaca most",
-        "time": 16.02
+        "time": 16.21
       },
       {
         "station": "pancevacki most",
-        "time": 16.08
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 16.11
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 16.14
-      },
-      {
-        "station": "rakovica",
-        "time": 16.22
-      },
-      {
-        "station": "knezevac",
         "time": 16.25
       },
       {
+        "station": "vukov spomenik",
+        "time": 16.28
+      },
+      {
+        "station": "karadjordjev park",
+        "time": 16.31
+      },
+      {
+        "station": "rakovica",
+        "time": 16.41
+      },
+      {
+        "station": "knezevac",
+        "time": 16.45
+      },
+      {
         "station": "kijevo",
-        "time": 16.27
+        "time": 16.47
       },
       {
         "station": "resnik",
-        "time": 16.3
+        "time": 16.5
       }
     ]
   },
@@ -1202,47 +1142,47 @@
     "itinerary": [
       {
         "station": "resnik",
-        "time": 19.25
+        "time": 19.1
       },
       {
         "station": "kijevo",
-        "time": 19.28
+        "time": 19.13
       },
       {
         "station": "knezevac",
-        "time": 19.3
+        "time": 19.15
       },
       {
         "station": "rakovica",
-        "time": 19.34
+        "time": 19.2
       },
       {
         "station": "karadjordjev park",
-        "time": 19.42
+        "time": 19.28
       },
       {
         "station": "vukov spomenik",
-        "time": 19.46
+        "time": 19.31
       },
       {
         "station": "pancevacki most",
-        "time": 19.49
+        "time": 19.34
       },
       {
         "station": "krnjaca most",
-        "time": 19.53
+        "time": 19.37
       },
       {
         "station": "krnjaca ukr",
-        "time": 19.56
+        "time": 19.4
       },
       {
         "station": "sebes",
-        "time": 19.59
+        "time": 19.42
       },
       {
         "station": "ovca",
-        "time": 20.02
+        "time": 19.45
       }
     ]
   },
@@ -1253,19 +1193,19 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 5.4
+        "time": 5.42
       },
       {
         "station": "sebes",
-        "time": 5.44
+        "time": 5.45
       },
       {
         "station": "krnjaca ukr",
-        "time": 5.48
+        "time": 5.49
       },
       {
         "station": "krnjaca most",
-        "time": 5.5
+        "time": 5.51
       },
       {
         "station": "pancevacki most",
@@ -1284,32 +1224,28 @@
         "time": 6.06
       },
       {
-        "station": "novi beograd",
-        "time": 6.1
-      },
-      {
         "station": "tosin bunar",
-        "time": 6.13
+        "time": 6.14
       },
       {
         "station": "zemun",
-        "time": 6.17
+        "time": 6.18
       },
       {
         "station": "altina",
-        "time": 6.2
+        "time": 6.21
       },
       {
         "station": "zemunsko polje",
-        "time": 6.22
+        "time": 6.23
       },
       {
         "station": "kamendin",
-        "time": 6.24
+        "time": 6.25
       },
       {
         "station": "batajnica",
-        "time": 6.28
+        "time": 6.29
       }
     ]
   },
@@ -1320,63 +1256,59 @@
     "itinerary": [
       {
         "station": "batajnica",
-        "time": 6
+        "time": 5.39
       },
       {
         "station": "kamendin",
-        "time": 6.04
+        "time": 5.43
       },
       {
         "station": "zemunsko polje",
-        "time": 6.06
+        "time": 5.46
       },
       {
         "station": "altina",
-        "time": 6.08
+        "time": 5.48
       },
       {
         "station": "zemun",
-        "time": 6.12
+        "time": 5.52
       },
       {
         "station": "tosin bunar",
-        "time": 6.16
-      },
-      {
-        "station": "novi beograd",
-        "time": 6.19
+        "time": 5.56
       },
       {
         "station": "beograd centar",
-        "time": 6.23
+        "time": 6.06
       },
       {
         "station": "karadjordjev park",
-        "time": 6.27
+        "time": 6.09
       },
       {
         "station": "vukov spomenik",
-        "time": 6.31
+        "time": 6.13
       },
       {
         "station": "pancevacki most",
-        "time": 6.35
+        "time": 6.16
       },
       {
         "station": "krnjaca most",
-        "time": 6.39
+        "time": 6.2
       },
       {
         "station": "krnjaca ukr",
-        "time": 6.42
+        "time": 6.23
       },
       {
         "station": "sebes",
-        "time": 6.45
+        "time": 6.25
       },
       {
         "station": "ovca",
-        "time": 6.48
+        "time": 6.28
       }
     ]
   },
@@ -1387,153 +1319,19 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 6.1
-      },
-      {
-        "station": "sebes",
-        "time": 6.14
-      },
-      {
-        "station": "krnjaca ukr",
-        "time": 6.18
-      },
-      {
-        "station": "krnjaca most",
-        "time": 6.2
-      },
-      {
-        "station": "pancevacki most",
-        "time": 6.26
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 6.29
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 6.33
-      },
-      {
-        "station": "beograd centar",
-        "time": 6.36
-      },
-      {
-        "station": "novi beograd",
-        "time": 6.4
-      },
-      {
-        "station": "tosin bunar",
-        "time": 6.43
-      },
-      {
-        "station": "zemun",
-        "time": 6.47
-      },
-      {
-        "station": "altina",
-        "time": 6.5
-      },
-      {
-        "station": "zemunsko polje",
-        "time": 6.52
-      },
-      {
-        "station": "kamendin",
-        "time": 6.54
-      },
-      {
-        "station": "batajnica",
-        "time": 6.58
-      }
-    ]
-  },
-  "8003": {
-    "id": 8003,
-    "directionId": 1,
-    "serviceFrequency": "wd",
-    "itinerary": [
-      {
-        "station": "batajnica",
-        "time": 6.3
-      },
-      {
-        "station": "kamendin",
-        "time": 6.34
-      },
-      {
-        "station": "zemunsko polje",
-        "time": 6.36
-      },
-      {
-        "station": "altina",
-        "time": 6.38
-      },
-      {
-        "station": "zemun",
         "time": 6.42
       },
       {
-        "station": "tosin bunar",
-        "time": 6.46
+        "station": "sebes",
+        "time": 6.45
       },
       {
-        "station": "novi beograd",
+        "station": "krnjaca ukr",
         "time": 6.49
       },
       {
-        "station": "beograd centar",
-        "time": 6.53
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 6.57
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 7.01
-      },
-      {
-        "station": "pancevacki most",
-        "time": 7.05
-      },
-      {
         "station": "krnjaca most",
-        "time": 7.09
-      },
-      {
-        "station": "krnjaca ukr",
-        "time": 7.12
-      },
-      {
-        "station": "sebes",
-        "time": 7.15
-      },
-      {
-        "station": "ovca",
-        "time": 7.18
-      }
-    ]
-  },
-  "8004": {
-    "id": 8004,
-    "directionId": 2,
-    "serviceFrequency": "wd",
-    "itinerary": [
-      {
-        "station": "ovca",
-        "time": 6.4
-      },
-      {
-        "station": "sebes",
-        "time": 6.44
-      },
-      {
-        "station": "krnjaca ukr",
-        "time": 6.48
-      },
-      {
-        "station": "krnjaca most",
-        "time": 6.5
+        "time": 6.51
       },
       {
         "station": "pancevacki most",
@@ -1550,10 +1348,6 @@
       {
         "station": "beograd centar",
         "time": 7.06
-      },
-      {
-        "station": "novi beograd",
-        "time": 7.1
       },
       {
         "station": "tosin bunar",
@@ -1581,77 +1375,73 @@
       }
     ]
   },
-  "8005": {
-    "id": 8005,
+  "8003": {
+    "id": 8003,
     "directionId": 1,
-    "serviceFrequency": "ed",
+    "serviceFrequency": "wd",
     "itinerary": [
       {
         "station": "batajnica",
-        "time": 7.1
+        "time": 6.12
       },
       {
         "station": "kamendin",
-        "time": 7.14
+        "time": 6.16
       },
       {
         "station": "zemunsko polje",
-        "time": 7.16
+        "time": 6.19
       },
       {
         "station": "altina",
-        "time": 7.18
+        "time": 6.21
       },
       {
         "station": "zemun",
-        "time": 7.22
+        "time": 6.25
       },
       {
         "station": "tosin bunar",
-        "time": 7.26
-      },
-      {
-        "station": "novi beograd",
-        "time": 7.29
+        "time": 6.29
       },
       {
         "station": "beograd centar",
-        "time": 7.33
+        "time": 6.39
       },
       {
         "station": "karadjordjev park",
-        "time": 7.37
+        "time": 6.42
       },
       {
         "station": "vukov spomenik",
-        "time": 7.41
+        "time": 6.46
       },
       {
         "station": "pancevacki most",
-        "time": 7.45
+        "time": 6.49
       },
       {
         "station": "krnjaca most",
-        "time": 7.49
+        "time": 6.53
       },
       {
         "station": "krnjaca ukr",
-        "time": 7.52
+        "time": 6.56
       },
       {
         "station": "sebes",
-        "time": 7.55
+        "time": 6.58
       },
       {
         "station": "ovca",
-        "time": 7.58
+        "time": 7.01
       }
     ]
   },
-  "8006": {
-    "id": 8006,
+  "8004": {
+    "id": 8004,
     "directionId": 2,
-    "serviceFrequency": "ed",
+    "serviceFrequency": "wd",
     "itinerary": [
       {
         "station": "ovca",
@@ -1659,35 +1449,31 @@
       },
       {
         "station": "sebes",
-        "time": 7.14
+        "time": 7.13
       },
       {
         "station": "krnjaca ukr",
-        "time": 7.18
+        "time": 7.17
       },
       {
         "station": "krnjaca most",
-        "time": 7.2
+        "time": 7.19
       },
       {
         "station": "pancevacki most",
-        "time": 7.26
+        "time": 7.24
       },
       {
         "station": "vukov spomenik",
-        "time": 7.29
+        "time": 7.27
       },
       {
         "station": "karadjordjev park",
-        "time": 7.33
+        "time": 7.31
       },
       {
         "station": "beograd centar",
-        "time": 7.36
-      },
-      {
-        "station": "novi beograd",
-        "time": 7.4
+        "time": 7.34
       },
       {
         "station": "tosin bunar",
@@ -1715,6 +1501,108 @@
       }
     ]
   },
+  "8005": {
+    "id": 8005,
+    "directionId": 1,
+    "serviceFrequency": "ed",
+    "itinerary": [
+      {
+        "station": "batajnica",
+        "time": 6.4
+      },
+      {
+        "station": "kamendin",
+        "time": 6.45
+      },
+      {
+        "station": "zemunsko polje",
+        "time": 6.47
+      },
+      {
+        "station": "altina",
+        "time": 6.49
+      },
+      {
+        "station": "zemun",
+        "time": 6.53
+      },
+      {
+        "station": "tosin bunar",
+        "time": 6.57
+      },
+      {
+        "station": "beograd centar",
+        "time": 7.08
+      },
+      {
+        "station": "karadjordjev park",
+        "time": 7.12
+      },
+      {
+        "station": "vukov spomenik",
+        "time": 7.15
+      },
+      {
+        "station": "pancevacki most",
+        "time": 7.2
+      },
+      {
+        "station": "krnjaca most",
+        "time": 7.24
+      },
+      {
+        "station": "krnjaca ukr",
+        "time": 7.26
+      },
+      {
+        "station": "sebes",
+        "time": 7.29
+      },
+      {
+        "station": "ovca",
+        "time": 7.32
+      }
+    ]
+  },
+  "8006": {
+    "id": 8006,
+    "directionId": 2,
+    "serviceFrequency": "ed",
+    "itinerary": [
+      {
+        "station": "ovca",
+        "time": 7.51
+      },
+      {
+        "station": "sebes",
+        "time": 7.54
+      },
+      {
+        "station": "krnjaca ukr",
+        "time": 7.58
+      },
+      {
+        "station": "krnjaca most",
+        "time": 8
+      },
+      {
+        "station": "pancevacki most",
+        "time": 8.05
+      },
+      {
+        "station": "vukov spomenik",
+        "time": 8.08
+      },
+      {
+        "station": "karadjordjev park",
+        "time": 8.12
+      },
+      {
+        "station": "beograd centar",
+        "time": 8.14
+      }
+    ]
+  },
   "8007": {
     "id": 8007,
     "directionId": 1,
@@ -1722,63 +1610,59 @@
     "itinerary": [
       {
         "station": "batajnica",
-        "time": 7.3
+        "time": 7.12
       },
       {
         "station": "kamendin",
-        "time": 7.34
+        "time": 7.16
       },
       {
         "station": "zemunsko polje",
-        "time": 7.36
+        "time": 7.19
       },
       {
         "station": "altina",
-        "time": 7.38
+        "time": 7.21
       },
       {
         "station": "zemun",
-        "time": 7.42
+        "time": 7.25
       },
       {
         "station": "tosin bunar",
-        "time": 7.46
-      },
-      {
-        "station": "novi beograd",
-        "time": 7.49
+        "time": 7.29
       },
       {
         "station": "beograd centar",
-        "time": 7.53
+        "time": 7.39
       },
       {
         "station": "karadjordjev park",
-        "time": 7.57
+        "time": 7.42
       },
       {
         "station": "vukov spomenik",
-        "time": 8.01
+        "time": 7.46
       },
       {
         "station": "pancevacki most",
-        "time": 8.05
+        "time": 7.49
       },
       {
         "station": "krnjaca most",
-        "time": 8.09
+        "time": 7.53
       },
       {
         "station": "krnjaca ukr",
-        "time": 8.12
+        "time": 7.56
       },
       {
         "station": "sebes",
-        "time": 8.15
+        "time": 7.58
       },
       {
         "station": "ovca",
-        "time": 8.18
+        "time": 8.01
       }
     ]
   },
@@ -1789,63 +1673,59 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 7.4
+        "time": 8.25
       },
       {
         "station": "sebes",
-        "time": 7.44
+        "time": 8.28
       },
       {
         "station": "krnjaca ukr",
-        "time": 7.48
+        "time": 8.32
       },
       {
         "station": "krnjaca most",
-        "time": 7.5
+        "time": 8.34
       },
       {
         "station": "pancevacki most",
-        "time": 7.56
+        "time": 8.39
       },
       {
         "station": "vukov spomenik",
-        "time": 7.59
+        "time": 8.42
       },
       {
         "station": "karadjordjev park",
-        "time": 8.03
+        "time": 8.46
       },
       {
         "station": "beograd centar",
-        "time": 8.06
-      },
-      {
-        "station": "novi beograd",
-        "time": 8.1
+        "time": 8.49
       },
       {
         "station": "tosin bunar",
-        "time": 8.13
+        "time": 8.58
       },
       {
         "station": "zemun",
-        "time": 8.17
+        "time": 9.02
       },
       {
         "station": "altina",
-        "time": 8.2
+        "time": 9.05
       },
       {
         "station": "zemunsko polje",
-        "time": 8.22
+        "time": 9.07
       },
       {
         "station": "kamendin",
-        "time": 8.24
+        "time": 9.09
       },
       {
         "station": "batajnica",
-        "time": 8.28
+        "time": 9.13
       }
     ]
   },
@@ -1856,63 +1736,59 @@
     "itinerary": [
       {
         "station": "batajnica",
-        "time": 8
+        "time": 7.46
       },
       {
         "station": "kamendin",
-        "time": 8.04
+        "time": 7.5
       },
       {
         "station": "zemunsko polje",
-        "time": 8.06
+        "time": 7.53
       },
       {
         "station": "altina",
-        "time": 8.08
+        "time": 7.55
       },
       {
         "station": "zemun",
-        "time": 8.12
+        "time": 7.58
       },
       {
         "station": "tosin bunar",
-        "time": 8.16
-      },
-      {
-        "station": "novi beograd",
-        "time": 8.19
+        "time": 8.02
       },
       {
         "station": "beograd centar",
-        "time": 8.23
+        "time": 8.11
       },
       {
         "station": "karadjordjev park",
-        "time": 8.27
+        "time": 8.14
       },
       {
         "station": "vukov spomenik",
-        "time": 8.31
+        "time": 8.17
       },
       {
         "station": "pancevacki most",
-        "time": 8.35
+        "time": 8.21
       },
       {
         "station": "krnjaca most",
-        "time": 8.39
+        "time": 8.25
       },
       {
         "station": "krnjaca ukr",
-        "time": 8.42
+        "time": 8.28
       },
       {
         "station": "sebes",
-        "time": 8.45
+        "time": 8.3
       },
       {
         "station": "ovca",
-        "time": 8.48
+        "time": 8.33
       }
     ]
   },
@@ -1923,173 +1799,35 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 8.1
-      },
-      {
-        "station": "sebes",
-        "time": 8.14
-      },
-      {
-        "station": "krnjaca ukr",
-        "time": 8.18
-      },
-      {
-        "station": "krnjaca most",
-        "time": 8.2
-      },
-      {
-        "station": "pancevacki most",
-        "time": 8.26
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 8.29
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 8.33
-      },
-      {
-        "station": "beograd centar",
-        "time": 8.36
-      },
-      {
-        "station": "novi beograd",
         "time": 8.4
       },
       {
-        "station": "tosin bunar",
+        "station": "sebes",
         "time": 8.43
       },
       {
-        "station": "zemun",
+        "station": "krnjaca ukr",
         "time": 8.47
       },
       {
-        "station": "altina",
-        "time": 8.5
-      },
-      {
-        "station": "zemunsko polje",
-        "time": 8.52
-      },
-      {
-        "station": "kamendin",
-        "time": 8.54
-      },
-      {
-        "station": "batajnica",
-        "time": 8.58
-      }
-    ]
-  },
-  "8011": {
-    "id": 8011,
-    "directionId": 1,
-    "serviceFrequency": "wd",
-    "itinerary": [
-      {
-        "station": "batajnica",
-        "time": 8.3
-      },
-      {
-        "station": "kamendin",
-        "time": 8.34
-      },
-      {
-        "station": "zemunsko polje",
-        "time": 8.36
-      },
-      {
-        "station": "altina",
-        "time": 8.38
-      },
-      {
-        "station": "zemun",
-        "time": 8.42
-      },
-      {
-        "station": "tosin bunar",
-        "time": 8.46
-      },
-      {
-        "station": "novi beograd",
+        "station": "krnjaca most",
         "time": 8.49
       },
       {
-        "station": "beograd centar",
-        "time": 8.53
+        "station": "pancevacki most",
+        "time": 8.54
       },
       {
-        "station": "karadjordjev park",
+        "station": "vukov spomenik",
         "time": 8.57
       },
       {
-        "station": "vukov spomenik",
+        "station": "karadjordjev park",
         "time": 9.01
       },
       {
-        "station": "pancevacki most",
-        "time": 9.05
-      },
-      {
-        "station": "krnjaca most",
-        "time": 9.09
-      },
-      {
-        "station": "krnjaca ukr",
-        "time": 9.12
-      },
-      {
-        "station": "sebes",
-        "time": 9.15
-      },
-      {
-        "station": "ovca",
-        "time": 9.18
-      }
-    ]
-  },
-  "8012": {
-    "id": 8012,
-    "directionId": 2,
-    "serviceFrequency": "wd",
-    "itinerary": [
-      {
-        "station": "ovca",
-        "time": 8.4
-      },
-      {
-        "station": "sebes",
-        "time": 8.44
-      },
-      {
-        "station": "krnjaca ukr",
-        "time": 8.48
-      },
-      {
-        "station": "krnjaca most",
-        "time": 8.5
-      },
-      {
-        "station": "pancevacki most",
-        "time": 8.56
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 8.59
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 9.03
-      },
-      {
         "station": "beograd centar",
-        "time": 9.06
-      },
-      {
-        "station": "novi beograd",
-        "time": 9.1
+        "time": 9.04
       },
       {
         "station": "tosin bunar",
@@ -2117,227 +1855,65 @@
       }
     ]
   },
-  "8013": {
-    "id": 8013,
-    "directionId": 1,
-    "serviceFrequency": "ed",
-    "itinerary": [
-      {
-        "station": "batajnica",
-        "time": 8.57
-      },
-      {
-        "station": "kamendin",
-        "time": 9.01
-      },
-      {
-        "station": "zemunsko polje",
-        "time": 9.03
-      },
-      {
-        "station": "altina",
-        "time": 9.05
-      },
-      {
-        "station": "zemun",
-        "time": 9.18
-      },
-      {
-        "station": "tosin bunar",
-        "time": 9.22
-      },
-      {
-        "station": "novi beograd",
-        "time": 9.25
-      },
-      {
-        "station": "beograd centar",
-        "time": 9.29
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 9.33
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 9.37
-      },
-      {
-        "station": "pancevacki most",
-        "time": 9.41
-      },
-      {
-        "station": "krnjaca most",
-        "time": 9.45
-      },
-      {
-        "station": "krnjaca ukr",
-        "time": 9.48
-      },
-      {
-        "station": "sebes",
-        "time": 9.51
-      },
-      {
-        "station": "ovca",
-        "time": 9.54
-      }
-    ]
-  },
-  "8014": {
-    "id": 8014,
-    "directionId": 2,
-    "serviceFrequency": "ed",
-    "itinerary": [
-      {
-        "station": "ovca",
-        "time": 9.1
-      },
-      {
-        "station": "sebes",
-        "time": 9.14
-      },
-      {
-        "station": "krnjaca ukr",
-        "time": 9.18
-      },
-      {
-        "station": "krnjaca most",
-        "time": 9.2
-      },
-      {
-        "station": "pancevacki most",
-        "time": 9.26
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 9.29
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 9.33
-      },
-      {
-        "station": "beograd centar",
-        "time": 9.36
-      },
-      {
-        "station": "novi beograd",
-        "time": 9.4
-      },
-      {
-        "station": "tosin bunar",
-        "time": 9.43
-      },
-      {
-        "station": "zemun",
-        "time": 9.47
-      },
-      {
-        "station": "altina",
-        "time": 9.5
-      },
-      {
-        "station": "zemunsko polje",
-        "time": 9.52
-      },
-      {
-        "station": "kamendin",
-        "time": 9.54
-      },
-      {
-        "station": "batajnica",
-        "time": 9.58
-      }
-    ]
-  },
-  "8015": {
-    "id": 8015,
+  "8011": {
+    "id": 8011,
     "directionId": 1,
     "serviceFrequency": "wd",
     "itinerary": [
       {
-        "station": "batajnica",
-        "time": 9.3
-      },
-      {
-        "station": "kamendin",
-        "time": 9.34
-      },
-      {
-        "station": "zemunsko polje",
-        "time": 9.36
-      },
-      {
-        "station": "altina",
-        "time": 9.38
-      },
-      {
-        "station": "zemun",
-        "time": 9.42
-      },
-      {
-        "station": "tosin bunar",
-        "time": 9.46
-      },
-      {
-        "station": "novi beograd",
-        "time": 9.49
-      },
-      {
         "station": "beograd centar",
-        "time": 9.53
+        "time": 8.36
       },
       {
         "station": "karadjordjev park",
-        "time": 9.57
+        "time": 8.39
       },
       {
         "station": "vukov spomenik",
-        "time": 10.01
+        "time": 8.42
       },
       {
         "station": "pancevacki most",
-        "time": 10.05
+        "time": 8.45
       },
       {
         "station": "krnjaca most",
-        "time": 10.09
+        "time": 8.49
       },
       {
         "station": "krnjaca ukr",
-        "time": 10.12
+        "time": 8.52
       },
       {
         "station": "sebes",
-        "time": 10.15
+        "time": 8.54
       },
       {
         "station": "ovca",
-        "time": 10.18
+        "time": 8.58
       }
     ]
   },
-  "8016": {
-    "id": 8016,
+  "8012": {
+    "id": 8012,
     "directionId": 2,
-    "serviceFrequency": "ed",
+    "serviceFrequency": "wd",
     "itinerary": [
       {
         "station": "ovca",
-        "time": 9.5
+        "time": 9.52
       },
       {
         "station": "sebes",
-        "time": 9.54
+        "time": 9.55
       },
       {
         "station": "krnjaca ukr",
-        "time": 9.58
+        "time": 9.59
       },
       {
         "station": "krnjaca most",
-        "time": 10
+        "time": 10.01
       },
       {
         "station": "pancevacki most",
@@ -2356,32 +1932,280 @@
         "time": 10.16
       },
       {
-        "station": "novi beograd",
-        "time": 10.2
-      },
-      {
         "station": "tosin bunar",
-        "time": 10.23
+        "time": 10.25
       },
       {
         "station": "zemun",
-        "time": 10.27
+        "time": 10.29
       },
       {
         "station": "altina",
-        "time": 10.3
-      },
-      {
-        "station": "zemunsko polje",
         "time": 10.32
       },
       {
-        "station": "kamendin",
+        "station": "zemunsko polje",
         "time": 10.34
       },
       {
+        "station": "kamendin",
+        "time": 10.36
+      },
+      {
         "station": "batajnica",
+        "time": 10.4
+      }
+    ]
+  },
+  "8013": {
+    "id": 8013,
+    "directionId": 1,
+    "serviceFrequency": "ed",
+    "itinerary": [
+      {
+        "station": "batajnica",
+        "time": 9.4
+      },
+      {
+        "station": "kamendin",
+        "time": 9.45
+      },
+      {
+        "station": "zemunsko polje",
+        "time": 9.47
+      },
+      {
+        "station": "altina",
+        "time": 9.49
+      },
+      {
+        "station": "zemun",
+        "time": 9.53
+      },
+      {
+        "station": "tosin bunar",
+        "time": 9.57
+      },
+      {
+        "station": "beograd centar",
+        "time": 10.07
+      },
+      {
+        "station": "karadjordjev park",
+        "time": 10.1
+      },
+      {
+        "station": "vukov spomenik",
+        "time": 10.13
+      },
+      {
+        "station": "pancevacki most",
+        "time": 10.17
+      },
+      {
+        "station": "krnjaca most",
+        "time": 10.21
+      },
+      {
+        "station": "krnjaca ukr",
+        "time": 10.23
+      },
+      {
+        "station": "sebes",
+        "time": 10.26
+      },
+      {
+        "station": "ovca",
+        "time": 10.29
+      }
+    ]
+  },
+  "8014": {
+    "id": 8014,
+    "directionId": 2,
+    "serviceFrequency": "ed",
+    "itinerary": [
+      {
+        "station": "ovca",
+        "time": 10.21
+      },
+      {
+        "station": "sebes",
+        "time": 10.24
+      },
+      {
+        "station": "krnjaca ukr",
+        "time": 10.28
+      },
+      {
+        "station": "krnjaca most",
+        "time": 10.3
+      },
+      {
+        "station": "pancevacki most",
+        "time": 10.35
+      },
+      {
+        "station": "vukov spomenik",
         "time": 10.38
+      },
+      {
+        "station": "karadjordjev park",
+        "time": 10.42
+      },
+      {
+        "station": "beograd centar",
+        "time": 10.45
+      },
+      {
+        "station": "tosin bunar",
+        "time": 10.54
+      },
+      {
+        "station": "zemun",
+        "time": 10.58
+      },
+      {
+        "station": "altina",
+        "time": 11.01
+      },
+      {
+        "station": "zemunsko polje",
+        "time": 11.03
+      },
+      {
+        "station": "kamendin",
+        "time": 11.05
+      },
+      {
+        "station": "batajnica",
+        "time": 11.09
+      }
+    ]
+  },
+  "8015": {
+    "id": 8015,
+    "directionId": 1,
+    "serviceFrequency": "wd",
+    "itinerary": [
+      {
+        "station": "batajnica",
+        "time": 9.56
+      },
+      {
+        "station": "kamendin",
+        "time": 10
+      },
+      {
+        "station": "zemunsko polje",
+        "time": 10.03
+      },
+      {
+        "station": "altina",
+        "time": 10.05
+      },
+      {
+        "station": "zemun",
+        "time": 10.09
+      },
+      {
+        "station": "tosin bunar",
+        "time": 10.13
+      },
+      {
+        "station": "beograd centar",
+        "time": 10.23
+      },
+      {
+        "station": "karadjordjev park",
+        "time": 10.26
+      },
+      {
+        "station": "vukov spomenik",
+        "time": 10.29
+      },
+      {
+        "station": "pancevacki most",
+        "time": 10.33
+      },
+      {
+        "station": "krnjaca most",
+        "time": 10.37
+      },
+      {
+        "station": "krnjaca ukr",
+        "time": 10.39
+      },
+      {
+        "station": "sebes",
+        "time": 10.42
+      },
+      {
+        "station": "ovca",
+        "time": 10.45
+      }
+    ]
+  },
+  "8016": {
+    "id": 8016,
+    "directionId": 2,
+    "serviceFrequency": "ed",
+    "itinerary": [
+      {
+        "station": "ovca",
+        "time": 10.56
+      },
+      {
+        "station": "sebes",
+        "time": 10.59
+      },
+      {
+        "station": "krnjaca ukr",
+        "time": 11.03
+      },
+      {
+        "station": "krnjaca most",
+        "time": 11.05
+      },
+      {
+        "station": "pancevacki most",
+        "time": 11.1
+      },
+      {
+        "station": "vukov spomenik",
+        "time": 11.13
+      },
+      {
+        "station": "karadjordjev park",
+        "time": 11.17
+      },
+      {
+        "station": "beograd centar",
+        "time": 11.21
+      },
+      {
+        "station": "tosin bunar",
+        "time": 11.29
+      },
+      {
+        "station": "zemun",
+        "time": 11.32
+      },
+      {
+        "station": "altina",
+        "time": 11.35
+      },
+      {
+        "station": "zemunsko polje",
+        "time": 11.37
+      },
+      {
+        "station": "kamendin",
+        "time": 11.39
+      },
+      {
+        "station": "batajnica",
+        "time": 11.43
       }
     ]
   },
@@ -2392,63 +2216,59 @@
     "itinerary": [
       {
         "station": "batajnica",
-        "time": 10.1
+        "time": 10.15
       },
       {
         "station": "kamendin",
-        "time": 10.14
+        "time": 10.19
       },
       {
         "station": "zemunsko polje",
-        "time": 10.16
-      },
-      {
-        "station": "altina",
-        "time": 10.18
-      },
-      {
-        "station": "zemun",
         "time": 10.22
       },
       {
-        "station": "tosin bunar",
-        "time": 10.26
+        "station": "altina",
+        "time": 10.24
       },
       {
-        "station": "novi beograd",
-        "time": 10.29
+        "station": "zemun",
+        "time": 10.28
+      },
+      {
+        "station": "tosin bunar",
+        "time": 10.32
       },
       {
         "station": "beograd centar",
-        "time": 10.33
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 10.37
-      },
-      {
-        "station": "vukov spomenik",
         "time": 10.41
       },
       {
+        "station": "karadjordjev park",
+        "time": 10.44
+      },
+      {
+        "station": "vukov spomenik",
+        "time": 10.47
+      },
+      {
         "station": "pancevacki most",
-        "time": 10.45
+        "time": 10.51
       },
       {
         "station": "krnjaca most",
-        "time": 10.49
-      },
-      {
-        "station": "krnjaca ukr",
-        "time": 10.52
-      },
-      {
-        "station": "sebes",
         "time": 10.55
       },
       {
+        "station": "krnjaca ukr",
+        "time": 10.57
+      },
+      {
+        "station": "sebes",
+        "time": 11
+      },
+      {
         "station": "ovca",
-        "time": 10.58
+        "time": 11.03
       }
     ]
   },
@@ -2459,63 +2279,43 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 10.5
+        "time": 11.21
       },
       {
         "station": "sebes",
-        "time": 10.54
+        "time": 11.24
       },
       {
         "station": "krnjaca ukr",
-        "time": 10.58
+        "time": 11.28
       },
       {
         "station": "krnjaca most",
-        "time": 11
-      },
-      {
-        "station": "pancevacki most",
-        "time": 11.06
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 11.09
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 11.13
-      },
-      {
-        "station": "beograd centar",
-        "time": 11.16
-      },
-      {
-        "station": "novi beograd",
-        "time": 11.2
-      },
-      {
-        "station": "tosin bunar",
-        "time": 11.23
-      },
-      {
-        "station": "zemun",
-        "time": 11.27
-      },
-      {
-        "station": "altina",
         "time": 11.3
       },
       {
-        "station": "zemunsko polje",
-        "time": 11.32
+        "station": "pancevacki most",
+        "time": 11.35
       },
       {
-        "station": "kamendin",
-        "time": 11.34
-      },
-      {
-        "station": "batajnica",
+        "station": "vukov spomenik",
         "time": 11.38
+      },
+      {
+        "station": "karadjordjev park",
+        "time": 11.42
+      },
+      {
+        "station": "beograd centar",
+        "time": 11.45
+      },
+      {
+        "station": "tosin bunar",
+        "time": 11.54
+      },
+      {
+        "station": "zemun",
+        "time": 11.56
       }
     ]
   },
@@ -2526,63 +2326,59 @@
     "itinerary": [
       {
         "station": "batajnica",
-        "time": 11.2
+        "time": 11.11
       },
       {
         "station": "kamendin",
-        "time": 11.24
+        "time": 11.15
       },
       {
         "station": "zemunsko polje",
-        "time": 11.26
+        "time": 11.18
       },
       {
         "station": "altina",
-        "time": 11.28
+        "time": 11.2
       },
       {
         "station": "zemun",
-        "time": 11.32
+        "time": 11.24
       },
       {
         "station": "tosin bunar",
-        "time": 11.36
-      },
-      {
-        "station": "novi beograd",
-        "time": 11.39
+        "time": 11.28
       },
       {
         "station": "beograd centar",
-        "time": 11.43
+        "time": 11.38
       },
       {
         "station": "karadjordjev park",
-        "time": 11.47
+        "time": 11.41
       },
       {
         "station": "vukov spomenik",
-        "time": 11.51
+        "time": 11.45
       },
       {
         "station": "pancevacki most",
-        "time": 11.55
+        "time": 11.48
       },
       {
         "station": "krnjaca most",
-        "time": 11.59
+        "time": 11.52
       },
       {
         "station": "krnjaca ukr",
-        "time": 12.02
+        "time": 11.55
       },
       {
         "station": "sebes",
-        "time": 12.05
+        "time": 11.57
       },
       {
         "station": "ovca",
-        "time": 12.08
+        "time": 12
       }
     ]
   },
@@ -2593,47 +2389,59 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 11.2
+        "time": 12.23
       },
       {
         "station": "sebes",
-        "time": 11.24
+        "time": 12.26
       },
       {
         "station": "krnjaca ukr",
-        "time": 11.28
+        "time": 12.3
       },
       {
         "station": "krnjaca most",
-        "time": 11.3
+        "time": 12.32
       },
       {
         "station": "pancevacki most",
-        "time": 11.36
+        "time": 12.37
       },
       {
         "station": "vukov spomenik",
-        "time": 11.39
+        "time": 12.4
       },
       {
         "station": "karadjordjev park",
-        "time": 11.43
+        "time": 12.44
       },
       {
         "station": "beograd centar",
-        "time": 11.46
-      },
-      {
-        "station": "novi beograd",
-        "time": 11.5
+        "time": 12.47
       },
       {
         "station": "tosin bunar",
-        "time": 11.53
+        "time": 12.56
       },
       {
         "station": "zemun",
-        "time": 11.56
+        "time": 13
+      },
+      {
+        "station": "altina",
+        "time": 13.03
+      },
+      {
+        "station": "zemunsko polje",
+        "time": 13.05
+      },
+      {
+        "station": "kamendin",
+        "time": 13.07
+      },
+      {
+        "station": "batajnica",
+        "time": 13.11
       }
     ]
   },
@@ -2644,63 +2452,59 @@
     "itinerary": [
       {
         "station": "batajnica",
-        "time": 12
+        "time": 11.44
       },
       {
         "station": "kamendin",
-        "time": 12.04
+        "time": 11.48
       },
       {
         "station": "zemunsko polje",
-        "time": 12.06
+        "time": 11.51
       },
       {
         "station": "altina",
-        "time": 12.08
+        "time": 11.53
       },
       {
         "station": "zemun",
-        "time": 12.12
+        "time": 11.57
       },
       {
         "station": "tosin bunar",
-        "time": 12.16
-      },
-      {
-        "station": "novi beograd",
-        "time": 12.19
+        "time": 12.01
       },
       {
         "station": "beograd centar",
-        "time": 12.23
+        "time": 12.11
       },
       {
         "station": "karadjordjev park",
-        "time": 12.27
+        "time": 12.14
       },
       {
         "station": "vukov spomenik",
-        "time": 12.31
+        "time": 12.18
       },
       {
         "station": "pancevacki most",
-        "time": 12.35
+        "time": 12.21
       },
       {
         "station": "krnjaca most",
-        "time": 12.39
+        "time": 12.25
       },
       {
         "station": "krnjaca ukr",
-        "time": 12.42
+        "time": 12.28
       },
       {
         "station": "sebes",
-        "time": 12.45
+        "time": 12.31
       },
       {
         "station": "ovca",
-        "time": 12.48
+        "time": 12.34
       }
     ]
   },
@@ -2711,141 +2515,7 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 12.1
-      },
-      {
-        "station": "sebes",
-        "time": 12.14
-      },
-      {
-        "station": "krnjaca ukr",
-        "time": 12.18
-      },
-      {
-        "station": "krnjaca most",
-        "time": 12.2
-      },
-      {
-        "station": "pancevacki most",
-        "time": 12.26
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 12.29
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 12.33
-      },
-      {
-        "station": "beograd centar",
-        "time": 12.36
-      },
-      {
-        "station": "novi beograd",
-        "time": 12.4
-      },
-      {
-        "station": "tosin bunar",
-        "time": 12.43
-      },
-      {
-        "station": "zemun",
-        "time": 12.47
-      },
-      {
-        "station": "altina",
-        "time": 12.5
-      },
-      {
-        "station": "zemunsko polje",
-        "time": 12.52
-      },
-      {
-        "station": "kamendin",
-        "time": 12.54
-      },
-      {
-        "station": "batajnica",
-        "time": 12.58
-      }
-    ]
-  },
-  "8023": {
-    "id": 8023,
-    "directionId": 1,
-    "serviceFrequency": "ed",
-    "itinerary": [
-      {
-        "station": "batajnica",
-        "time": 12.35
-      },
-      {
-        "station": "kamendin",
-        "time": 12.39
-      },
-      {
-        "station": "zemunsko polje",
-        "time": 12.41
-      },
-      {
-        "station": "altina",
-        "time": 12.43
-      },
-      {
-        "station": "zemun",
-        "time": 12.47
-      },
-      {
-        "station": "tosin bunar",
-        "time": 12.51
-      },
-      {
-        "station": "novi beograd",
-        "time": 12.54
-      },
-      {
-        "station": "beograd centar",
-        "time": 12.58
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 13.02
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 13.06
-      },
-      {
-        "station": "pancevacki most",
-        "time": 13.1
-      },
-      {
-        "station": "krnjaca most",
-        "time": 13.14
-      },
-      {
-        "station": "krnjaca ukr",
-        "time": 13.17
-      },
-      {
-        "station": "sebes",
-        "time": 13.2
-      },
-      {
-        "station": "ovca",
-        "time": 13.23
-      }
-    ]
-  },
-  "8024": {
-    "id": 8024,
-    "directionId": 2,
-    "serviceFrequency": "ed",
-    "itinerary": [
-      {
-        "station": "ovca",
-        "time": 13.1
+        "time": 13.11
       },
       {
         "station": "sebes",
@@ -2861,47 +2531,169 @@
       },
       {
         "station": "pancevacki most",
-        "time": 13.26
+        "time": 13.25
       },
       {
         "station": "vukov spomenik",
-        "time": 13.29
+        "time": 13.28
       },
       {
         "station": "karadjordjev park",
-        "time": 13.33
+        "time": 13.32
       },
       {
         "station": "beograd centar",
-        "time": 13.36
-      },
-      {
-        "station": "novi beograd",
-        "time": 13.4
+        "time": 13.35
       },
       {
         "station": "tosin bunar",
-        "time": 13.43
+        "time": 13.44
       },
       {
         "station": "zemun",
-        "time": 13.47
+        "time": 13.48
       },
       {
         "station": "altina",
-        "time": 13.5
+        "time": 13.51
       },
       {
         "station": "zemunsko polje",
-        "time": 13.52
+        "time": 13.53
       },
       {
         "station": "kamendin",
-        "time": 13.54
+        "time": 13.55
       },
       {
         "station": "batajnica",
+        "time": 13.59
+      }
+    ]
+  },
+  "8023": {
+    "id": 8023,
+    "directionId": 1,
+    "serviceFrequency": "ed",
+    "itinerary": [
+      {
+        "station": "batajnica",
+        "time": 13.11
+      },
+      {
+        "station": "kamendin",
+        "time": 13.15
+      },
+      {
+        "station": "zemunsko polje",
+        "time": 13.18
+      },
+      {
+        "station": "altina",
+        "time": 13.2
+      },
+      {
+        "station": "zemun",
+        "time": 13.24
+      },
+      {
+        "station": "tosin bunar",
+        "time": 13.28
+      },
+      {
+        "station": "beograd centar",
+        "time": 13.38
+      },
+      {
+        "station": "karadjordjev park",
+        "time": 13.41
+      },
+      {
+        "station": "vukov spomenik",
+        "time": 13.45
+      },
+      {
+        "station": "pancevacki most",
+        "time": 13.48
+      },
+      {
+        "station": "krnjaca most",
+        "time": 13.52
+      },
+      {
+        "station": "krnjaca ukr",
+        "time": 13.55
+      },
+      {
+        "station": "sebes",
         "time": 13.58
+      },
+      {
+        "station": "ovca",
+        "time": 14.01
+      }
+    ]
+  },
+  "8024": {
+    "id": 8024,
+    "directionId": 2,
+    "serviceFrequency": "ed",
+    "itinerary": [
+      {
+        "station": "ovca",
+        "time": 13.51
+      },
+      {
+        "station": "sebes",
+        "time": 13.55
+      },
+      {
+        "station": "krnjaca ukr",
+        "time": 13.58
+      },
+      {
+        "station": "krnjaca most",
+        "time": 14
+      },
+      {
+        "station": "pancevacki most",
+        "time": 14.05
+      },
+      {
+        "station": "vukov spomenik",
+        "time": 14.08
+      },
+      {
+        "station": "karadjordjev park",
+        "time": 14.12
+      },
+      {
+        "station": "beograd centar",
+        "time": 14.15
+      },
+      {
+        "station": "tosin bunar",
+        "time": 14.24
+      },
+      {
+        "station": "zemun",
+        "time": 14.28
+      },
+      {
+        "station": "altina",
+        "time": 14.31
+      },
+      {
+        "station": "zemunsko polje",
+        "time": 14.33
+      },
+      {
+        "station": "kamendin",
+        "time": 14.35
+      },
+      {
+        "station": "batajnica",
+        "time": 14.39
       }
     ]
   },
@@ -2912,63 +2704,59 @@
     "itinerary": [
       {
         "station": "batajnica",
-        "time": 14
+        "time": 13.42
       },
       {
         "station": "kamendin",
-        "time": 14.04
+        "time": 13.46
       },
       {
         "station": "zemunsko polje",
-        "time": 14.06
+        "time": 13.49
       },
       {
         "station": "altina",
-        "time": 14.08
+        "time": 13.51
       },
       {
         "station": "zemun",
-        "time": 14.12
+        "time": 13.55
       },
       {
         "station": "tosin bunar",
-        "time": 14.16
-      },
-      {
-        "station": "novi beograd",
-        "time": 14.19
+        "time": 13.59
       },
       {
         "station": "beograd centar",
-        "time": 14.23
+        "time": 14.09
       },
       {
         "station": "karadjordjev park",
-        "time": 14.27
+        "time": 14.12
       },
       {
         "station": "vukov spomenik",
-        "time": 14.31
+        "time": 14.16
       },
       {
         "station": "pancevacki most",
-        "time": 14.35
+        "time": 14.19
       },
       {
         "station": "krnjaca most",
-        "time": 14.39
+        "time": 14.23
       },
       {
         "station": "krnjaca ukr",
-        "time": 14.42
+        "time": 14.26
       },
       {
         "station": "sebes",
-        "time": 14.45
+        "time": 14.28
       },
       {
         "station": "ovca",
-        "time": 14.48
+        "time": 14.31
       }
     ]
   },
@@ -2979,141 +2767,7 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 13.5
-      },
-      {
-        "station": "sebes",
-        "time": 13.54
-      },
-      {
-        "station": "krnjaca ukr",
-        "time": 13.58
-      },
-      {
-        "station": "krnjaca most",
-        "time": 14
-      },
-      {
-        "station": "pancevacki most",
-        "time": 14.06
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 14.09
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 14.13
-      },
-      {
-        "station": "beograd centar",
-        "time": 14.16
-      },
-      {
-        "station": "novi beograd",
-        "time": 14.2
-      },
-      {
-        "station": "tosin bunar",
-        "time": 14.23
-      },
-      {
-        "station": "zemun",
-        "time": 14.27
-      },
-      {
-        "station": "altina",
-        "time": 14.3
-      },
-      {
-        "station": "zemunsko polje",
-        "time": 14.32
-      },
-      {
-        "station": "kamendin",
-        "time": 14.34
-      },
-      {
-        "station": "batajnica",
-        "time": 14.38
-      }
-    ]
-  },
-  "8027": {
-    "id": 8027,
-    "directionId": 1,
-    "serviceFrequency": "wd",
-    "itinerary": [
-      {
-        "station": "batajnica",
-        "time": 14.3
-      },
-      {
-        "station": "kamendin",
-        "time": 14.34
-      },
-      {
-        "station": "zemunsko polje",
-        "time": 14.36
-      },
-      {
-        "station": "altina",
-        "time": 14.38
-      },
-      {
-        "station": "zemun",
-        "time": 14.42
-      },
-      {
-        "station": "tosin bunar",
-        "time": 14.46
-      },
-      {
-        "station": "novi beograd",
-        "time": 14.49
-      },
-      {
-        "station": "beograd centar",
-        "time": 14.53
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 14.57
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 15.01
-      },
-      {
-        "station": "pancevacki most",
-        "time": 15.05
-      },
-      {
-        "station": "krnjaca most",
-        "time": 15.09
-      },
-      {
-        "station": "krnjaca ukr",
-        "time": 15.12
-      },
-      {
-        "station": "sebes",
-        "time": 15.15
-      },
-      {
-        "station": "ovca",
-        "time": 15.18
-      }
-    ]
-  },
-  "8028": {
-    "id": 8028,
-    "directionId": 2,
-    "serviceFrequency": "wd",
-    "itinerary": [
-      {
-        "station": "ovca",
-        "time": 14.4
+        "time": 14.41
       },
       {
         "station": "sebes",
@@ -3129,27 +2783,23 @@
       },
       {
         "station": "pancevacki most",
-        "time": 14.56
+        "time": 14.55
       },
       {
         "station": "vukov spomenik",
-        "time": 14.59
+        "time": 14.58
       },
       {
         "station": "karadjordjev park",
-        "time": 15.03
+        "time": 15.02
       },
       {
         "station": "beograd centar",
-        "time": 15.06
-      },
-      {
-        "station": "novi beograd",
-        "time": 15.1
+        "time": 15.05
       },
       {
         "station": "tosin bunar",
-        "time": 15.13
+        "time": 15.14
       },
       {
         "station": "zemun",
@@ -3173,77 +2823,73 @@
       }
     ]
   },
-  "8029": {
-    "id": 8029,
+  "8027": {
+    "id": 8027,
     "directionId": 1,
-    "serviceFrequency": "ed",
+    "serviceFrequency": "wd",
     "itinerary": [
       {
         "station": "batajnica",
-        "time": 15.1
+        "time": 14.41
       },
       {
         "station": "kamendin",
-        "time": 15.14
+        "time": 14.45
       },
       {
         "station": "zemunsko polje",
-        "time": 15.16
+        "time": 14.48
       },
       {
         "station": "altina",
-        "time": 15.18
+        "time": 14.5
       },
       {
         "station": "zemun",
-        "time": 15.22
+        "time": 14.54
       },
       {
         "station": "tosin bunar",
-        "time": 15.26
-      },
-      {
-        "station": "novi beograd",
-        "time": 15.29
+        "time": 14.58
       },
       {
         "station": "beograd centar",
-        "time": 15.33
+        "time": 15.08
       },
       {
         "station": "karadjordjev park",
-        "time": 15.37
+        "time": 15.11
       },
       {
         "station": "vukov spomenik",
-        "time": 15.41
+        "time": 15.14
       },
       {
         "station": "pancevacki most",
-        "time": 15.45
+        "time": 15.17
       },
       {
         "station": "krnjaca most",
-        "time": 15.49
+        "time": 15.21
       },
       {
         "station": "krnjaca ukr",
-        "time": 15.52
+        "time": 15.24
       },
       {
         "station": "sebes",
-        "time": 15.55
+        "time": 15.26
       },
       {
         "station": "ovca",
-        "time": 15.58
+        "time": 15.29
       }
     ]
   },
-  "8030": {
-    "id": 8030,
+  "8028": {
+    "id": 8028,
     "directionId": 2,
-    "serviceFrequency": "ed",
+    "serviceFrequency": "wd",
     "itinerary": [
       {
         "station": "ovca",
@@ -3251,35 +2897,31 @@
       },
       {
         "station": "sebes",
-        "time": 15.14
+        "time": 15.13
       },
       {
         "station": "krnjaca ukr",
-        "time": 15.18
+        "time": 15.17
       },
       {
         "station": "krnjaca most",
-        "time": 15.2
+        "time": 15.19
       },
       {
         "station": "pancevacki most",
-        "time": 15.26
+        "time": 15.24
       },
       {
         "station": "vukov spomenik",
-        "time": 15.29
+        "time": 15.27
       },
       {
         "station": "karadjordjev park",
-        "time": 15.33
+        "time": 15.31
       },
       {
         "station": "beograd centar",
-        "time": 15.36
-      },
-      {
-        "station": "novi beograd",
-        "time": 15.4
+        "time": 15.34
       },
       {
         "station": "tosin bunar",
@@ -3307,6 +2949,132 @@
       }
     ]
   },
+  "8029": {
+    "id": 8029,
+    "directionId": 1,
+    "serviceFrequency": "ed",
+    "itinerary": [
+      {
+        "station": "batajnica",
+        "time": 15.11
+      },
+      {
+        "station": "kamendin",
+        "time": 15.15
+      },
+      {
+        "station": "zemunsko polje",
+        "time": 15.18
+      },
+      {
+        "station": "altina",
+        "time": 15.2
+      },
+      {
+        "station": "zemun",
+        "time": 15.24
+      },
+      {
+        "station": "tosin bunar",
+        "time": 15.28
+      },
+      {
+        "station": "beograd centar",
+        "time": 15.38
+      },
+      {
+        "station": "karadjordjev park",
+        "time": 15.41
+      },
+      {
+        "station": "vukov spomenik",
+        "time": 15.45
+      },
+      {
+        "station": "pancevacki most",
+        "time": 15.48
+      },
+      {
+        "station": "krnjaca most",
+        "time": 15.52
+      },
+      {
+        "station": "krnjaca ukr",
+        "time": 15.55
+      },
+      {
+        "station": "sebes",
+        "time": 15.57
+      },
+      {
+        "station": "ovca",
+        "time": 16
+      }
+    ]
+  },
+  "8030": {
+    "id": 8030,
+    "directionId": 2,
+    "serviceFrequency": "ed",
+    "itinerary": [
+      {
+        "station": "ovca",
+        "time": 15.52
+      },
+      {
+        "station": "sebes",
+        "time": 15.55
+      },
+      {
+        "station": "krnjaca ukr",
+        "time": 15.59
+      },
+      {
+        "station": "krnjaca most",
+        "time": 16.01
+      },
+      {
+        "station": "pancevacki most",
+        "time": 16.06
+      },
+      {
+        "station": "vukov spomenik",
+        "time": 16.09
+      },
+      {
+        "station": "karadjordjev park",
+        "time": 16.13
+      },
+      {
+        "station": "beograd centar",
+        "time": 16.16
+      },
+      {
+        "station": "tosin bunar",
+        "time": 16.24
+      },
+      {
+        "station": "zemun",
+        "time": 16.28
+      },
+      {
+        "station": "altina",
+        "time": 16.31
+      },
+      {
+        "station": "zemunsko polje",
+        "time": 16.33
+      },
+      {
+        "station": "kamendin",
+        "time": 16.35
+      },
+      {
+        "station": "batajnica",
+        "time": 16.39
+      }
+    ]
+  },
   "8031": {
     "id": 8031,
     "directionId": 1,
@@ -3314,63 +3082,59 @@
     "itinerary": [
       {
         "station": "batajnica",
-        "time": 15.3
-      },
-      {
-        "station": "kamendin",
-        "time": 15.34
-      },
-      {
-        "station": "zemunsko polje",
-        "time": 15.36
-      },
-      {
-        "station": "altina",
-        "time": 15.38
-      },
-      {
-        "station": "zemun",
         "time": 15.42
       },
       {
-        "station": "tosin bunar",
+        "station": "kamendin",
         "time": 15.46
       },
       {
-        "station": "novi beograd",
+        "station": "zemunsko polje",
         "time": 15.49
       },
       {
+        "station": "altina",
+        "time": 15.51
+      },
+      {
+        "station": "zemun",
+        "time": 15.55
+      },
+      {
+        "station": "tosin bunar",
+        "time": 15.59
+      },
+      {
         "station": "beograd centar",
-        "time": 15.53
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 15.57
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 16.01
-      },
-      {
-        "station": "pancevacki most",
-        "time": 16.05
-      },
-      {
-        "station": "krnjaca most",
         "time": 16.09
       },
       {
-        "station": "krnjaca ukr",
+        "station": "karadjordjev park",
         "time": 16.12
       },
       {
+        "station": "vukov spomenik",
+        "time": 16.16
+      },
+      {
+        "station": "pancevacki most",
+        "time": 16.19
+      },
+      {
+        "station": "krnjaca most",
+        "time": 16.23
+      },
+      {
+        "station": "krnjaca ukr",
+        "time": 16.26
+      },
+      {
         "station": "sebes",
-        "time": 16.15
+        "time": 16.28
       },
       {
         "station": "ovca",
-        "time": 16.18
+        "time": 16.31
       }
     ]
   },
@@ -3381,63 +3145,59 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 15.4
+        "time": 16.26
       },
       {
         "station": "sebes",
-        "time": 15.44
+        "time": 16.29
       },
       {
         "station": "krnjaca ukr",
-        "time": 15.48
+        "time": 16.33
       },
       {
         "station": "krnjaca most",
-        "time": 15.5
+        "time": 16.35
       },
       {
         "station": "pancevacki most",
-        "time": 15.56
+        "time": 16.4
       },
       {
         "station": "vukov spomenik",
-        "time": 15.59
+        "time": 16.43
       },
       {
         "station": "karadjordjev park",
-        "time": 16.03
+        "time": 16.47
       },
       {
         "station": "beograd centar",
-        "time": 16.06
-      },
-      {
-        "station": "novi beograd",
-        "time": 16.1
+        "time": 16.51
       },
       {
         "station": "tosin bunar",
-        "time": 16.13
+        "time": 16.58
       },
       {
         "station": "zemun",
-        "time": 16.17
+        "time": 17.02
       },
       {
         "station": "altina",
-        "time": 16.2
+        "time": 17.05
       },
       {
         "station": "zemunsko polje",
-        "time": 16.22
+        "time": 17.07
       },
       {
         "station": "kamendin",
-        "time": 16.24
+        "time": 17.09
       },
       {
         "station": "batajnica",
-        "time": 16.28
+        "time": 17.13
       }
     ]
   },
@@ -3448,63 +3208,59 @@
     "itinerary": [
       {
         "station": "batajnica",
-        "time": 16
+        "time": 16.11
       },
       {
         "station": "kamendin",
-        "time": 16.04
+        "time": 16.15
       },
       {
         "station": "zemunsko polje",
-        "time": 16.06
+        "time": 16.18
       },
       {
         "station": "altina",
-        "time": 16.08
+        "time": 16.2
       },
       {
         "station": "zemun",
-        "time": 16.12
+        "time": 16.24
       },
       {
         "station": "tosin bunar",
-        "time": 16.16
-      },
-      {
-        "station": "novi beograd",
-        "time": 16.19
+        "time": 16.28
       },
       {
         "station": "beograd centar",
-        "time": 16.23
+        "time": 16.37
       },
       {
         "station": "karadjordjev park",
-        "time": 16.27
+        "time": 16.4
       },
       {
         "station": "vukov spomenik",
-        "time": 16.31
+        "time": 16.43
       },
       {
         "station": "pancevacki most",
-        "time": 16.35
+        "time": 16.46
       },
       {
         "station": "krnjaca most",
-        "time": 16.39
+        "time": 16.5
       },
       {
         "station": "krnjaca ukr",
-        "time": 16.42
+        "time": 16.53
       },
       {
         "station": "sebes",
-        "time": 16.45
+        "time": 16.55
       },
       {
         "station": "ovca",
-        "time": 16.48
+        "time": 16.59
       }
     ]
   },
@@ -3515,153 +3271,19 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 16.2
-      },
-      {
-        "station": "sebes",
-        "time": 16.24
-      },
-      {
-        "station": "krnjaca ukr",
-        "time": 16.28
-      },
-      {
-        "station": "krnjaca most",
-        "time": 16.3
-      },
-      {
-        "station": "pancevacki most",
-        "time": 16.36
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 16.39
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 16.43
-      },
-      {
-        "station": "beograd centar",
-        "time": 16.46
-      },
-      {
-        "station": "novi beograd",
-        "time": 16.5
-      },
-      {
-        "station": "tosin bunar",
-        "time": 16.53
-      },
-      {
-        "station": "zemun",
-        "time": 16.57
-      },
-      {
-        "station": "altina",
-        "time": 17
-      },
-      {
-        "station": "zemunsko polje",
-        "time": 17.02
-      },
-      {
-        "station": "kamendin",
-        "time": 17.04
-      },
-      {
-        "station": "batajnica",
-        "time": 17.08
-      }
-    ]
-  },
-  "8035": {
-    "id": 8035,
-    "directionId": 1,
-    "serviceFrequency": "wd",
-    "itinerary": [
-      {
-        "station": "batajnica",
-        "time": 16.3
-      },
-      {
-        "station": "kamendin",
-        "time": 16.34
-      },
-      {
-        "station": "zemunsko polje",
-        "time": 16.36
-      },
-      {
-        "station": "altina",
-        "time": 16.38
-      },
-      {
-        "station": "zemun",
         "time": 16.42
       },
       {
-        "station": "tosin bunar",
-        "time": 16.46
+        "station": "sebes",
+        "time": 16.45
       },
       {
-        "station": "novi beograd",
+        "station": "krnjaca ukr",
         "time": 16.49
       },
       {
-        "station": "beograd centar",
-        "time": 16.53
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 16.57
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 17.01
-      },
-      {
-        "station": "pancevacki most",
-        "time": 17.05
-      },
-      {
         "station": "krnjaca most",
-        "time": 17.09
-      },
-      {
-        "station": "krnjaca ukr",
-        "time": 17.12
-      },
-      {
-        "station": "sebes",
-        "time": 17.15
-      },
-      {
-        "station": "ovca",
-        "time": 17.18
-      }
-    ]
-  },
-  "8036": {
-    "id": 8036,
-    "directionId": 2,
-    "serviceFrequency": "wd",
-    "itinerary": [
-      {
-        "station": "ovca",
-        "time": 16.4
-      },
-      {
-        "station": "sebes",
-        "time": 16.44
-      },
-      {
-        "station": "krnjaca ukr",
-        "time": 16.48
-      },
-      {
-        "station": "krnjaca most",
-        "time": 16.5
+        "time": 16.51
       },
       {
         "station": "pancevacki most",
@@ -3677,11 +3299,7 @@
       },
       {
         "station": "beograd centar",
-        "time": 17.06
-      },
-      {
-        "station": "novi beograd",
-        "time": 17.1
+        "time": 17.05
       },
       {
         "station": "tosin bunar",
@@ -3697,105 +3315,101 @@
       },
       {
         "station": "zemunsko polje",
-        "time": 17.22
+        "time": 17.21
       },
       {
         "station": "kamendin",
-        "time": 17.24
+        "time": 17.23
       },
       {
         "station": "batajnica",
-        "time": 17.28
+        "time": 17.27
       }
     ]
   },
-  "8037": {
-    "id": 8037,
+  "8035": {
+    "id": 8035,
     "directionId": 1,
-    "serviceFrequency": "ed",
+    "serviceFrequency": "wd",
     "itinerary": [
       {
         "station": "batajnica",
-        "time": 17.1
+        "time": 16.44
       },
       {
         "station": "kamendin",
-        "time": 17.14
+        "time": 16.48
       },
       {
         "station": "zemunsko polje",
-        "time": 17.16
+        "time": 16.51
       },
       {
         "station": "altina",
-        "time": 17.18
+        "time": 16.53
       },
       {
         "station": "zemun",
-        "time": 17.22
+        "time": 16.57
       },
       {
         "station": "tosin bunar",
-        "time": 17.26
-      },
-      {
-        "station": "novi beograd",
-        "time": 17.29
+        "time": 17.01
       },
       {
         "station": "beograd centar",
-        "time": 17.33
+        "time": 17.11
       },
       {
         "station": "karadjordjev park",
-        "time": 17.37
+        "time": 17.14
       },
       {
         "station": "vukov spomenik",
-        "time": 17.41
+        "time": 17.18
       },
       {
         "station": "pancevacki most",
-        "time": 17.45
+        "time": 17.21
       },
       {
         "station": "krnjaca most",
-        "time": 17.49
+        "time": 17.25
       },
       {
         "station": "krnjaca ukr",
-        "time": 17.52
+        "time": 17.28
       },
       {
         "station": "sebes",
-        "time": 17.55
+        "time": 17.3
       },
       {
         "station": "ovca",
-        "time": 17.58
+        "time": 17.33
       }
     ]
   },
-  "8038": {
-    "id": 8038,
+  "8036": {
+    "id": 8036,
     "directionId": 2,
     "serviceFrequency": "ed",
     "itinerary": [
       {
         "station": "ovca",
-        "time": 17.1
+        "time": 17.12
       },
       {
         "station": "sebes",
-        "time": 17.14
+        "time": 17.15
       },
       {
         "station": "krnjaca ukr",
-        "time": 17.18
+        "time": 17.19
       },
       {
         "station": "krnjaca most",
-        "time": 17.2
+        "time": 17.21
       },
       {
         "station": "pancevacki most",
@@ -3812,10 +3426,6 @@
       {
         "station": "beograd centar",
         "time": 17.36
-      },
-      {
-        "station": "novi beograd",
-        "time": 17.4
       },
       {
         "station": "tosin bunar",
@@ -3843,6 +3453,69 @@
       }
     ]
   },
+  "8037": {
+    "id": 8037,
+    "directionId": 1,
+    "serviceFrequency": "ed",
+    "itinerary": [
+      {
+        "station": "batajnica",
+        "time": 17.27
+      },
+      {
+        "station": "kamendin",
+        "time": 17.3
+      },
+      {
+        "station": "zemunsko polje",
+        "time": 17.32
+      },
+      {
+        "station": "altina",
+        "time": 17.34
+      },
+      {
+        "station": "zemun",
+        "time": 17.38
+      },
+      {
+        "station": "tosin bunar",
+        "time": 17.41
+      },
+      {
+        "station": "beograd centar",
+        "time": 17.51
+      },
+      {
+        "station": "karadjordjev park",
+        "time": 17.54
+      },
+      {
+        "station": "vukov spomenik",
+        "time": 17.57
+      },
+      {
+        "station": "pancevacki most",
+        "time": 18.01
+      },
+      {
+        "station": "krnjaca most",
+        "time": 18.05
+      },
+      {
+        "station": "krnjaca ukr",
+        "time": 18.07
+      },
+      {
+        "station": "sebes",
+        "time": 18.1
+      },
+      {
+        "station": "ovca",
+        "time": 18.13
+      }
+    ]
+  },
   "8039": {
     "id": 8039,
     "directionId": 1,
@@ -3850,63 +3523,59 @@
     "itinerary": [
       {
         "station": "batajnica",
-        "time": 17.3
-      },
-      {
-        "station": "kamendin",
-        "time": 17.34
-      },
-      {
-        "station": "zemunsko polje",
-        "time": 17.36
-      },
-      {
-        "station": "altina",
-        "time": 17.38
-      },
-      {
-        "station": "zemun",
-        "time": 17.42
-      },
-      {
-        "station": "tosin bunar",
-        "time": 17.46
-      },
-      {
-        "station": "novi beograd",
-        "time": 17.49
-      },
-      {
-        "station": "beograd centar",
-        "time": 17.53
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 17.57
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 18.01
-      },
-      {
-        "station": "pancevacki most",
-        "time": 18.05
-      },
-      {
-        "station": "krnjaca most",
-        "time": 18.09
-      },
-      {
-        "station": "krnjaca ukr",
         "time": 18.12
       },
       {
+        "station": "kamendin",
+        "time": 18.16
+      },
+      {
+        "station": "zemunsko polje",
+        "time": 18.19
+      },
+      {
+        "station": "altina",
+        "time": 18.21
+      },
+      {
+        "station": "zemun",
+        "time": 18.25
+      },
+      {
+        "station": "tosin bunar",
+        "time": 18.29
+      },
+      {
+        "station": "beograd centar",
+        "time": 18.39
+      },
+      {
+        "station": "karadjordjev park",
+        "time": 18.42
+      },
+      {
+        "station": "vukov spomenik",
+        "time": 18.45
+      },
+      {
+        "station": "pancevacki most",
+        "time": 18.48
+      },
+      {
+        "station": "krnjaca most",
+        "time": 18.52
+      },
+      {
+        "station": "krnjaca ukr",
+        "time": 18.54
+      },
+      {
         "station": "sebes",
-        "time": 18.15
+        "time": 18.57
       },
       {
         "station": "ovca",
-        "time": 18.18
+        "time": 19
       }
     ]
   },
@@ -3917,63 +3586,59 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 17.5
+        "time": 18.56
       },
       {
         "station": "sebes",
-        "time": 17.54
+        "time": 18.59
       },
       {
         "station": "krnjaca ukr",
-        "time": 17.58
+        "time": 19.03
       },
       {
         "station": "krnjaca most",
-        "time": 18
+        "time": 19.05
       },
       {
         "station": "pancevacki most",
-        "time": 18.06
+        "time": 19.1
       },
       {
         "station": "vukov spomenik",
-        "time": 18.09
+        "time": 19.13
       },
       {
         "station": "karadjordjev park",
-        "time": 18.13
+        "time": 19.17
       },
       {
         "station": "beograd centar",
-        "time": 18.16
-      },
-      {
-        "station": "novi beograd",
-        "time": 18.2
+        "time": 19.2
       },
       {
         "station": "tosin bunar",
-        "time": 18.23
+        "time": 19.29
       },
       {
         "station": "zemun",
-        "time": 18.27
+        "time": 19.32
       },
       {
         "station": "altina",
-        "time": 18.3
+        "time": 19.35
       },
       {
         "station": "zemunsko polje",
-        "time": 18.32
+        "time": 19.37
       },
       {
         "station": "kamendin",
-        "time": 18.34
+        "time": 19.39
       },
       {
         "station": "batajnica",
-        "time": 18.38
+        "time": 19.43
       }
     ]
   },
@@ -3984,63 +3649,59 @@
     "itinerary": [
       {
         "station": "batajnica",
-        "time": 18.3
+        "time": 18.47
       },
       {
         "station": "kamendin",
-        "time": 18.34
+        "time": 18.51
       },
       {
         "station": "zemunsko polje",
-        "time": 18.36
+        "time": 18.54
       },
       {
         "station": "altina",
-        "time": 18.38
+        "time": 18.56
       },
       {
         "station": "zemun",
-        "time": 18.42
+        "time": 18.59
       },
       {
         "station": "tosin bunar",
-        "time": 18.46
-      },
-      {
-        "station": "novi beograd",
-        "time": 18.49
+        "time": 19.03
       },
       {
         "station": "beograd centar",
-        "time": 18.53
+        "time": 19.11
       },
       {
         "station": "karadjordjev park",
-        "time": 18.57
+        "time": 19.14
       },
       {
         "station": "vukov spomenik",
-        "time": 19.01
+        "time": 19.17
       },
       {
         "station": "pancevacki most",
-        "time": 19.05
+        "time": 19.21
       },
       {
         "station": "krnjaca most",
-        "time": 19.09
+        "time": 19.25
       },
       {
         "station": "krnjaca ukr",
-        "time": 19.12
+        "time": 19.27
       },
       {
         "station": "sebes",
-        "time": 19.15
+        "time": 19.3
       },
       {
         "station": "ovca",
-        "time": 19.18
+        "time": 19.33
       }
     ]
   },
@@ -4051,145 +3712,27 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 18.4
-      },
-      {
-        "station": "sebes",
-        "time": 18.44
-      },
-      {
-        "station": "krnjaca ukr",
-        "time": 18.48
-      },
-      {
-        "station": "krnjaca most",
-        "time": 18.5
-      },
-      {
-        "station": "pancevacki most",
-        "time": 18.56
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 18.59
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 19.03
-      },
-      {
-        "station": "beograd centar",
-        "time": 19.06
-      },
-      {
-        "station": "novi beograd",
-        "time": 19.1
-      },
-      {
-        "station": "tosin bunar",
-        "time": 19.13
-      },
-      {
-        "station": "zemun",
-        "time": 19.16
-      }
-    ]
-  },
-  "8043": {
-    "id": 8043,
-    "directionId": 1,
-    "serviceFrequency": "wd",
-    "itinerary": [
-      {
-        "station": "batajnica",
-        "time": 19.1
-      },
-      {
-        "station": "kamendin",
         "time": 19.14
       },
       {
-        "station": "zemunsko polje",
-        "time": 19.16
-      },
-      {
-        "station": "altina",
-        "time": 19.18
-      },
-      {
-        "station": "zemun",
-        "time": 19.22
-      },
-      {
-        "station": "tosin bunar",
-        "time": 19.26
-      },
-      {
-        "station": "novi beograd",
-        "time": 19.29
-      },
-      {
-        "station": "beograd centar",
-        "time": 19.33
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 19.37
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 19.41
-      },
-      {
-        "station": "pancevacki most",
-        "time": 19.45
-      },
-      {
-        "station": "krnjaca most",
-        "time": 19.49
+        "station": "sebes",
+        "time": 19.17
       },
       {
         "station": "krnjaca ukr",
-        "time": 19.52
-      },
-      {
-        "station": "sebes",
-        "time": 19.55
-      },
-      {
-        "station": "ovca",
-        "time": 19.58
-      }
-    ]
-  },
-  "8044": {
-    "id": 8044,
-    "directionId": 2,
-    "serviceFrequency": "ed",
-    "itinerary": [
-      {
-        "station": "ovca",
-        "time": 19.1
-      },
-      {
-        "station": "sebes",
-        "time": 19.14
-      },
-      {
-        "station": "krnjaca ukr",
-        "time": 19.18
-      },
-      {
-        "station": "krnjaca most",
         "time": 19.2
       },
       {
+        "station": "krnjaca most",
+        "time": 19.23
+      },
+      {
         "station": "pancevacki most",
-        "time": 19.26
+        "time": 19.27
       },
       {
         "station": "vukov spomenik",
-        "time": 19.29
+        "time": 19.3
       },
       {
         "station": "karadjordjev park",
@@ -4200,110 +3743,86 @@
         "time": 19.36
       },
       {
-        "station": "novi beograd",
-        "time": 19.4
-      },
-      {
         "station": "tosin bunar",
-        "time": 19.43
+        "time": 19.44
       },
       {
         "station": "zemun",
         "time": 19.47
-      },
-      {
-        "station": "altina",
-        "time": 19.5
-      },
-      {
-        "station": "zemunsko polje",
-        "time": 19.52
-      },
-      {
-        "station": "kamendin",
-        "time": 19.54
-      },
-      {
-        "station": "batajnica",
-        "time": 19.58
       }
     ]
   },
-  "8045": {
-    "id": 8045,
+  "8043": {
+    "id": 8043,
     "directionId": 1,
-    "serviceFrequency": "ed",
+    "serviceFrequency": "wd",
     "itinerary": [
       {
         "station": "batajnica",
-        "time": 20
+        "time": 19.11
       },
       {
         "station": "kamendin",
-        "time": 20.04
+        "time": 19.16
       },
       {
         "station": "zemunsko polje",
-        "time": 20.06
+        "time": 19.18
       },
       {
         "station": "altina",
-        "time": 20.08
+        "time": 19.2
       },
       {
         "station": "zemun",
-        "time": 20.12
+        "time": 19.24
       },
       {
         "station": "tosin bunar",
-        "time": 20.16
-      },
-      {
-        "station": "novi beograd",
-        "time": 20.19
+        "time": 19.28
       },
       {
         "station": "beograd centar",
-        "time": 20.23
+        "time": 19.38
       },
       {
         "station": "karadjordjev park",
-        "time": 20.27
+        "time": 19.41
       },
       {
         "station": "vukov spomenik",
-        "time": 20.31
+        "time": 19.45
       },
       {
         "station": "pancevacki most",
-        "time": 20.35
+        "time": 19.48
       },
       {
         "station": "krnjaca most",
-        "time": 20.39
+        "time": 19.52
       },
       {
         "station": "krnjaca ukr",
-        "time": 20.42
+        "time": 19.55
       },
       {
         "station": "sebes",
-        "time": 20.45
+        "time": 19.57
       },
       {
         "station": "ovca",
-        "time": 20.48
+        "time": 20
       }
     ]
   },
-  "8046": {
-    "id": 8046,
+  "8044": {
+    "id": 8044,
     "directionId": 2,
     "serviceFrequency": "ed",
     "itinerary": [
       {
         "station": "ovca",
-        "time": 19.4
+        "time": 19.41
       },
       {
         "station": "sebes",
@@ -4319,27 +3838,23 @@
       },
       {
         "station": "pancevacki most",
-        "time": 19.56
+        "time": 19.55
       },
       {
         "station": "vukov spomenik",
-        "time": 19.59
+        "time": 19.58
       },
       {
         "station": "karadjordjev park",
-        "time": 20.03
+        "time": 20.02
       },
       {
         "station": "beograd centar",
-        "time": 20.06
-      },
-      {
-        "station": "novi beograd",
-        "time": 20.1
+        "time": 20.05
       },
       {
         "station": "tosin bunar",
-        "time": 20.13
+        "time": 20.14
       },
       {
         "station": "zemun",
@@ -4363,6 +3878,159 @@
       }
     ]
   },
+  "8045": {
+    "id": 8045,
+    "directionId": 1,
+    "serviceFrequency": "ed",
+    "itinerary": [
+      {
+        "station": "batajnica",
+        "time": 20.14
+      },
+      {
+        "station": "kamendin",
+        "time": 20.18
+      },
+      {
+        "station": "zemunsko polje",
+        "time": 20.21
+      },
+      {
+        "station": "altina",
+        "time": 20.23
+      },
+      {
+        "station": "zemun",
+        "time": 20.27
+      },
+      {
+        "station": "tosin bunar",
+        "time": 20.31
+      },
+      {
+        "station": "beograd centar",
+        "time": 20.41
+      },
+      {
+        "station": "karadjordjev park",
+        "time": 20.44
+      },
+      {
+        "station": "vukov spomenik",
+        "time": 20.48
+      },
+      {
+        "station": "pancevacki most",
+        "time": 20.51
+      },
+      {
+        "station": "krnjaca most",
+        "time": 20.55
+      },
+      {
+        "station": "krnjaca ukr",
+        "time": 20.58
+      },
+      {
+        "station": "sebes",
+        "time": 21
+      },
+      {
+        "station": "ovca",
+        "time": 21.03
+      }
+    ]
+  },
+  "8046": {
+    "id": 8046,
+    "directionId": 2,
+    "serviceFrequency": "ed",
+    "itinerary": [
+      {
+        "station": "ovca",
+        "time": 20.25
+      },
+      {
+        "station": "sebes",
+        "time": 20.28
+      },
+      {
+        "station": "krnjaca ukr",
+        "time": 20.32
+      },
+      {
+        "station": "krnjaca most",
+        "time": 20.34
+      },
+      {
+        "station": "pancevacki most",
+        "time": 20.39
+      },
+      {
+        "station": "vukov spomenik",
+        "time": 20.42
+      },
+      {
+        "station": "karadjordjev park",
+        "time": 20.46
+      },
+      {
+        "station": "beograd centar",
+        "time": 20.49
+      },
+      {
+        "station": "tosin bunar",
+        "time": 20.58
+      },
+      {
+        "station": "zemun",
+        "time": 21.02
+      },
+      {
+        "station": "altina",
+        "time": 21.05
+      },
+      {
+        "station": "zemunsko polje",
+        "time": 21.07
+      },
+      {
+        "station": "kamendin",
+        "time": 21.09
+      },
+      {
+        "station": "batajnica",
+        "time": 21.13
+      }
+    ]
+  },
+  "8047": {
+    "id": 8047,
+    "directionId": 1,
+    "serviceFrequency": "ed",
+    "itinerary": [
+      {
+        "station": "batajnica",
+        "time": 21.12
+      },
+      {
+        "station": "kamendin",
+        "time": 21.16
+      },
+      {
+        "station": "zemunsko polje",
+        "time": 21.19
+      },
+      {
+        "station": "altina",
+        "time": 21.21
+      },
+      {
+        "station": "zemun",
+        "time": 21.24
+      }
+    ]
+  },
   "8048": {
     "id": 8048,
     "directionId": 2,
@@ -4370,63 +4038,86 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 20.2
+        "time": 21.25
       },
       {
         "station": "sebes",
-        "time": 20.24
+        "time": 21.28
       },
       {
         "station": "krnjaca ukr",
-        "time": 20.28
+        "time": 21.32
       },
       {
         "station": "krnjaca most",
-        "time": 20.3
+        "time": 21.34
       },
       {
         "station": "pancevacki most",
-        "time": 20.36
+        "time": 21.39
       },
       {
         "station": "vukov spomenik",
-        "time": 20.39
+        "time": 21.42
       },
       {
         "station": "karadjordjev park",
-        "time": 20.43
+        "time": 21.46
       },
       {
         "station": "beograd centar",
-        "time": 20.46
-      },
-      {
-        "station": "novi beograd",
-        "time": 20.5
+        "time": 21.49
       },
       {
         "station": "tosin bunar",
-        "time": 20.53
+        "time": 21.58
       },
       {
         "station": "zemun",
-        "time": 20.57
+        "time": 22.02
       },
       {
         "station": "altina",
-        "time": 21
+        "time": 22.05
       },
       {
         "station": "zemunsko polje",
-        "time": 21.02
+        "time": 22.07
       },
       {
         "station": "kamendin",
-        "time": 21.04
+        "time": 22.09
       },
       {
         "station": "batajnica",
-        "time": 21.08
+        "time": 22.13
+      }
+    ]
+  },
+  "8049": {
+    "id": 8049,
+    "directionId": 1,
+    "serviceFrequency": "ed",
+    "itinerary": [
+      {
+        "station": "batajnica",
+        "time": 21.3
+      },
+      {
+        "station": "kamendin",
+        "time": 21.34
+      },
+      {
+        "station": "zemunsko polje",
+        "time": 21.37
+      },
+      {
+        "station": "altina",
+        "time": 21.39
+      },
+      {
+        "station": "zemun",
+        "time": 21.42
       }
     ]
   },
@@ -4437,90 +4128,97 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 21.1
-      },
-      {
-        "station": "sebes",
-        "time": 21.14
-      },
-      {
-        "station": "krnjaca ukr",
-        "time": 21.18
-      },
-      {
-        "station": "krnjaca most",
-        "time": 21.2
-      },
-      {
-        "station": "pancevacki most",
-        "time": 21.26
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 21.29
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 21.33
-      },
-      {
-        "station": "beograd centar",
-        "time": 21.36
-      },
-      {
-        "station": "novi beograd",
-        "time": 21.4
-      },
-      {
-        "station": "tosin bunar",
-        "time": 21.43
-      },
-      {
-        "station": "zemun",
-        "time": 21.47
-      },
-      {
-        "station": "altina",
-        "time": 21.5
-      },
-      {
-        "station": "zemunsko polje",
         "time": 21.52
       },
       {
-        "station": "kamendin",
-        "time": 21.54
+        "station": "sebes",
+        "time": 21.55
       },
       {
+        "station": "krnjaca ukr",
+        "time": 21.59
+      },
+      {
+        "station": "krnjaca most",
+        "time": 22.01
+      },
+      {
+        "station": "pancevacki most",
+        "time": 22.06
+      },
+      {
+        "station": "vukov spomenik",
+        "time": 22.09
+      },
+      {
+        "station": "karadjordjev park",
+        "time": 22.13
+      },
+      {
+        "station": "beograd centar",
+        "time": 22.16
+      },
+      {
+        "station": "tosin bunar",
+        "time": 22.25
+      },
+      {
+        "station": "zemun",
+        "time": 22.28
+      }
+    ]
+  },
+  "8051": {
+    "id": 8051,
+    "directionId": 1,
+    "serviceFrequency": "ed",
+    "itinerary": [
+      {
         "station": "batajnica",
-        "time": 21.58
+        "time": 22.42
+      },
+      {
+        "station": "kamendin",
+        "time": 22.46
+      },
+      {
+        "station": "zemunsko polje",
+        "time": 22.49
+      },
+      {
+        "station": "altina",
+        "time": 22.51
+      },
+      {
+        "station": "zemun",
+        "time": 22.54
       }
     ]
   },
   "8205": {
     "id": 8205,
     "directionId": 1,
-    "serviceFrequency": "ed",
+    "serviceFrequency": "wd",
     "itinerary": [
       {
         "station": "beograd centar",
-        "time": 10.4
+        "time": 10.32
       },
       {
         "station": "rakovica",
-        "time": 10.49
+        "time": 10.42
       },
       {
         "station": "knezevac",
-        "time": 10.52
+        "time": 10.46
       },
       {
         "station": "kijevo",
-        "time": 10.54
+        "time": 10.47
       },
       {
         "station": "resnik",
-        "time": 10.57
+        "time": 10.51
       }
     ]
   },
@@ -4531,23 +4229,23 @@
     "itinerary": [
       {
         "station": "beograd centar",
-        "time": 11.4
+        "time": 11.42
       },
       {
         "station": "rakovica",
-        "time": 11.49
-      },
-      {
-        "station": "knezevac",
         "time": 11.52
       },
       {
+        "station": "knezevac",
+        "time": 11.56
+      },
+      {
         "station": "kijevo",
-        "time": 11.54
+        "time": 11.57
       },
       {
         "station": "resnik",
-        "time": 11.57
+        "time": 12.01
       }
     ]
   },
@@ -4558,47 +4256,47 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 6.2
+        "time": 5.54
       },
       {
         "station": "sebes",
-        "time": 6.24
+        "time": 5.57
       },
       {
         "station": "krnjaca ukr",
-        "time": 6.28
+        "time": 6
       },
       {
         "station": "krnjaca most",
-        "time": 6.3
+        "time": 6.03
       },
       {
         "station": "pancevacki most",
-        "time": 6.35
+        "time": 6.07
       },
       {
         "station": "vukov spomenik",
-        "time": 6.38
+        "time": 6.1
       },
       {
         "station": "karadjordjev park",
-        "time": 6.41
+        "time": 6.13
       },
       {
         "station": "rakovica",
-        "time": 6.5
+        "time": 6.23
       },
       {
         "station": "knezevac",
-        "time": 6.53
+        "time": 6.27
       },
       {
         "station": "kijevo",
-        "time": 6.55
+        "time": 6.29
       },
       {
         "station": "resnik",
-        "time": 6.58
+        "time": 6.32
       }
     ]
   },
@@ -4621,11 +4319,11 @@
       },
       {
         "station": "rakovica",
-        "time": 5.49
+        "time": 5.5
       },
       {
         "station": "karadjordjev park",
-        "time": 5.57
+        "time": 5.58
       },
       {
         "station": "vukov spomenik",
@@ -4637,19 +4335,19 @@
       },
       {
         "station": "krnjaca most",
-        "time": 6.08
+        "time": 6.07
       },
       {
         "station": "krnjaca ukr",
-        "time": 6.11
+        "time": 6.1
       },
       {
         "station": "sebes",
-        "time": 6.14
+        "time": 6.12
       },
       {
         "station": "ovca",
-        "time": 6.17
+        "time": 6.15
       }
     ]
   },
@@ -4664,27 +4362,27 @@
       },
       {
         "station": "sebes",
-        "time": 7.39
+        "time": 7.38
       },
       {
         "station": "krnjaca ukr",
-        "time": 7.43
+        "time": 7.42
       },
       {
         "station": "krnjaca most",
-        "time": 7.45
+        "time": 7.44
       },
       {
         "station": "pancevacki most",
-        "time": 7.5
+        "time": 7.48
       },
       {
         "station": "vukov spomenik",
-        "time": 7.53
+        "time": 7.51
       },
       {
         "station": "karadjordjev park",
-        "time": 7.56
+        "time": 7.54
       },
       {
         "station": "rakovica",
@@ -4711,47 +4409,47 @@
     "itinerary": [
       {
         "station": "resnik",
-        "time": 8
+        "time": 7.18
       },
       {
         "station": "kijevo",
-        "time": 8.03
+        "time": 7.21
       },
       {
         "station": "knezevac",
-        "time": 8.05
+        "time": 7.23
       },
       {
         "station": "rakovica",
-        "time": 8.09
+        "time": 7.28
       },
       {
         "station": "karadjordjev park",
-        "time": 8.17
+        "time": 7.37
       },
       {
         "station": "vukov spomenik",
-        "time": 8.21
+        "time": 7.4
       },
       {
         "station": "pancevacki most",
-        "time": 8.24
+        "time": 7.42
       },
       {
         "station": "krnjaca most",
-        "time": 8.28
+        "time": 7.45
       },
       {
         "station": "krnjaca ukr",
-        "time": 8.31
+        "time": 7.48
       },
       {
         "station": "sebes",
-        "time": 8.34
+        "time": 7.5
       },
       {
         "station": "ovca",
-        "time": 8.37
+        "time": 7.53
       }
     ]
   },
@@ -4766,31 +4464,31 @@
       },
       {
         "station": "sebes",
-        "time": 8.24
+        "time": 8.23
       },
       {
         "station": "krnjaca ukr",
-        "time": 8.28
+        "time": 8.26
       },
       {
         "station": "krnjaca most",
-        "time": 8.3
+        "time": 8.29
       },
       {
         "station": "pancevacki most",
-        "time": 8.35
+        "time": 8.33
       },
       {
         "station": "vukov spomenik",
-        "time": 8.38
+        "time": 8.36
       },
       {
         "station": "karadjordjev park",
-        "time": 8.41
+        "time": 8.39
       },
       {
         "station": "rakovica",
-        "time": 8.5
+        "time": 8.49
       },
       {
         "station": "knezevac",
@@ -4813,54 +4511,54 @@
     "itinerary": [
       {
         "station": "resnik",
-        "time": 9.3
+        "time": 9.15
       },
       {
         "station": "kijevo",
-        "time": 9.33
+        "time": 9.18
       },
       {
         "station": "knezevac",
-        "time": 9.35
+        "time": 9.2
       },
       {
         "station": "rakovica",
-        "time": 9.39
+        "time": 9.25
       },
       {
         "station": "karadjordjev park",
-        "time": 9.47
+        "time": 9.33
       },
       {
         "station": "vukov spomenik",
-        "time": 9.51
+        "time": 9.36
       },
       {
         "station": "pancevacki most",
-        "time": 9.54
+        "time": 9.39
       },
       {
         "station": "krnjaca most",
-        "time": 9.58
+        "time": 9.42
       },
       {
         "station": "krnjaca ukr",
-        "time": 10.01
+        "time": 9.45
       },
       {
         "station": "sebes",
-        "time": 10.04
+        "time": 9.47
       },
       {
         "station": "ovca",
-        "time": 10.07
+        "time": 9.5
       }
     ]
   },
   "8307": {
     "id": 8307,
     "directionId": 2,
-    "serviceFrequency": "ed",
+    "serviceFrequency": "wd",
     "itinerary": [
       {
         "station": "resnik",
@@ -4880,7 +4578,7 @@
       },
       {
         "station": "beograd centar",
-        "time": 10.17
+        "time": 10.18
       }
     ]
   },
@@ -4891,47 +4589,47 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 9.18
+        "time": 9.1
       },
       {
         "station": "sebes",
-        "time": 9.22
+        "time": 9.13
       },
       {
         "station": "krnjaca ukr",
-        "time": 9.26
+        "time": 9.16
       },
       {
         "station": "krnjaca most",
-        "time": 9.28
+        "time": 9.19
       },
       {
         "station": "pancevacki most",
-        "time": 9.33
+        "time": 9.23
       },
       {
         "station": "vukov spomenik",
-        "time": 9.36
+        "time": 9.26
       },
       {
         "station": "karadjordjev park",
-        "time": 9.39
+        "time": 9.29
       },
       {
         "station": "rakovica",
-        "time": 9.48
+        "time": 9.39
       },
       {
         "station": "knezevac",
-        "time": 9.51
+        "time": 9.43
       },
       {
         "station": "kijevo",
-        "time": 9.53
+        "time": 9.45
       },
       {
         "station": "resnik",
-        "time": 9.56
+        "time": 9.48
       }
     ]
   },
@@ -4942,23 +4640,23 @@
     "itinerary": [
       {
         "station": "resnik",
-        "time": 11
+        "time": 11.07
       },
       {
         "station": "kijevo",
-        "time": 11.03
+        "time": 11.1
       },
       {
         "station": "knezevac",
-        "time": 11.05
+        "time": 11.11
       },
       {
         "station": "rakovica",
-        "time": 11.09
+        "time": 11.16
       },
       {
         "station": "beograd centar",
-        "time": 11.17
+        "time": 11.25
       }
     ]
   },
@@ -4969,47 +4667,47 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 10.35
+        "time": 11.02
       },
       {
         "station": "sebes",
-        "time": 10.39
-      },
-      {
-        "station": "krnjaca ukr",
-        "time": 10.43
-      },
-      {
-        "station": "krnjaca most",
-        "time": 10.45
-      },
-      {
-        "station": "pancevacki most",
-        "time": 10.5
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 10.53
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 10.56
-      },
-      {
-        "station": "rakovica",
         "time": 11.05
       },
       {
-        "station": "knezevac",
+        "station": "krnjaca ukr",
         "time": 11.08
       },
       {
+        "station": "krnjaca most",
+        "time": 11.11
+      },
+      {
+        "station": "pancevacki most",
+        "time": 11.15
+      },
+      {
+        "station": "vukov spomenik",
+        "time": 11.18
+      },
+      {
+        "station": "karadjordjev park",
+        "time": 11.21
+      },
+      {
+        "station": "rakovica",
+        "time": 11.31
+      },
+      {
+        "station": "knezevac",
+        "time": 11.35
+      },
+      {
         "station": "kijevo",
-        "time": 11.1
+        "time": 11.37
       },
       {
         "station": "resnik",
-        "time": 11.13
+        "time": 11.4
       }
     ]
   },
@@ -5028,7 +4726,7 @@
       },
       {
         "station": "knezevac",
-        "time": 11.45
+        "time": 11.44
       },
       {
         "station": "rakovica",
@@ -5036,7 +4734,7 @@
       },
       {
         "station": "karadjordjev park",
-        "time": 11.57
+        "time": 11.58
       },
       {
         "station": "vukov spomenik",
@@ -5048,26 +4746,26 @@
       },
       {
         "station": "krnjaca most",
-        "time": 12.08
+        "time": 12.07
       },
       {
         "station": "krnjaca ukr",
-        "time": 12.11
+        "time": 12.09
       },
       {
         "station": "sebes",
-        "time": 12.14
+        "time": 12.12
       },
       {
         "station": "ovca",
-        "time": 12.17
+        "time": 12.15
       }
     ]
   },
   "8314": {
     "id": 8314,
     "directionId": 1,
-    "serviceFrequency": "ed",
+    "serviceFrequency": "wd",
     "itinerary": [
       {
         "station": "ovca",
@@ -5075,31 +4773,31 @@
       },
       {
         "station": "sebes",
-        "time": 12.44
+        "time": 12.43
       },
       {
         "station": "krnjaca ukr",
-        "time": 12.48
+        "time": 12.46
       },
       {
         "station": "krnjaca most",
-        "time": 12.5
+        "time": 12.49
       },
       {
         "station": "pancevacki most",
-        "time": 12.55
+        "time": 12.53
       },
       {
         "station": "vukov spomenik",
-        "time": 12.58
+        "time": 12.56
       },
       {
         "station": "karadjordjev park",
-        "time": 13.01
+        "time": 12.59
       },
       {
         "station": "rakovica",
-        "time": 13.1
+        "time": 13.09
       },
       {
         "station": "knezevac",
@@ -5112,57 +4810,6 @@
       {
         "station": "resnik",
         "time": 13.18
-      }
-    ]
-  },
-  "8316": {
-    "id": 8316,
-    "directionId": 1,
-    "serviceFrequency": "ed",
-    "itinerary": [
-      {
-        "station": "ovca",
-        "time": 13.25
-      },
-      {
-        "station": "sebes",
-        "time": 13.29
-      },
-      {
-        "station": "krnjaca ukr",
-        "time": 13.33
-      },
-      {
-        "station": "krnjaca most",
-        "time": 13.35
-      },
-      {
-        "station": "pancevacki most",
-        "time": 13.4
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 13.43
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 13.46
-      },
-      {
-        "station": "rakovica",
-        "time": 13.55
-      },
-      {
-        "station": "knezevac",
-        "time": 13.58
-      },
-      {
-        "station": "kijevo",
-        "time": 14
-      },
-      {
-        "station": "resnik",
-        "time": 14.03
       }
     ]
   },
@@ -5185,11 +4832,11 @@
       },
       {
         "station": "rakovica",
-        "time": 12.59
+        "time": 13
       },
       {
         "station": "karadjordjev park",
-        "time": 13.07
+        "time": 13.08
       },
       {
         "station": "vukov spomenik",
@@ -5201,19 +4848,19 @@
       },
       {
         "station": "krnjaca most",
-        "time": 13.18
+        "time": 13.17
       },
       {
         "station": "krnjaca ukr",
-        "time": 13.21
+        "time": 13.2
       },
       {
         "station": "sebes",
-        "time": 13.24
+        "time": 13.22
       },
       {
         "station": "ovca",
-        "time": 13.27
+        "time": 13.25
       }
     ]
   },
@@ -5224,98 +4871,47 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 13.55
+        "time": 14
       },
       {
         "station": "sebes",
-        "time": 13.59
-      },
-      {
-        "station": "krnjaca ukr",
         "time": 14.03
       },
       {
+        "station": "krnjaca ukr",
+        "time": 14.06
+      },
+      {
         "station": "krnjaca most",
-        "time": 14.05
+        "time": 14.09
       },
       {
         "station": "pancevacki most",
-        "time": 14.1
-      },
-      {
-        "station": "vukov spomenik",
         "time": 14.13
       },
       {
-        "station": "karadjordjev park",
+        "station": "vukov spomenik",
         "time": 14.16
       },
       {
-        "station": "rakovica",
-        "time": 14.25
-      },
-      {
-        "station": "knezevac",
-        "time": 14.28
-      },
-      {
-        "station": "kijevo",
-        "time": 14.3
-      },
-      {
-        "station": "resnik",
-        "time": 14.33
-      }
-    ]
-  },
-  "8319": {
-    "id": 8319,
-    "directionId": 2,
-    "serviceFrequency": "ed",
-    "itinerary": [
-      {
-        "station": "resnik",
-        "time": 13.2
-      },
-      {
-        "station": "kijevo",
-        "time": 13.23
-      },
-      {
-        "station": "knezevac",
-        "time": 13.25
-      },
-      {
-        "station": "rakovica",
-        "time": 13.29
-      },
-      {
         "station": "karadjordjev park",
-        "time": 13.37
+        "time": 14.19
       },
       {
-        "station": "vukov spomenik",
-        "time": 13.41
+        "station": "rakovica",
+        "time": 14.29
       },
       {
-        "station": "pancevacki most",
-        "time": 13.44
+        "station": "knezevac",
+        "time": 14.33
       },
       {
-        "station": "krnjaca most",
-        "time": 13.48
+        "station": "kijevo",
+        "time": 14.35
       },
       {
-        "station": "krnjaca ukr",
-        "time": 13.51
-      },
-      {
-        "station": "sebes",
-        "time": 13.54
-      },
-      {
-        "station": "ovca",
-        "time": 13.57
+        "station": "resnik",
+        "time": 14.38
       }
     ]
   },
@@ -5326,11 +4922,11 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 14.2
+        "time": 14.22
       },
       {
         "station": "sebes",
-        "time": 14.24
+        "time": 14.25
       },
       {
         "station": "krnjaca ukr",
@@ -5338,7 +4934,7 @@
       },
       {
         "station": "krnjaca most",
-        "time": 14.3
+        "time": 14.31
       },
       {
         "station": "pancevacki most",
@@ -5354,121 +4950,70 @@
       },
       {
         "station": "rakovica",
-        "time": 14.5
+        "time": 14.51
       },
       {
         "station": "knezevac",
-        "time": 14.53
-      },
-      {
-        "station": "kijevo",
         "time": 14.55
       },
       {
+        "station": "kijevo",
+        "time": 14.57
+      },
+      {
         "station": "resnik",
-        "time": 14.58
+        "time": 15
       }
     ]
   },
   "8321": {
     "id": 8321,
     "directionId": 2,
-    "serviceFrequency": "ed",
+    "serviceFrequency": "wd",
     "itinerary": [
       {
         "station": "resnik",
-        "time": 14
+        "time": 14.1
       },
       {
         "station": "kijevo",
-        "time": 14.03
+        "time": 14.13
       },
       {
         "station": "knezevac",
-        "time": 14.05
+        "time": 14.15
       },
       {
         "station": "rakovica",
-        "time": 14.09
+        "time": 14.2
       },
       {
         "station": "karadjordjev park",
-        "time": 14.17
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 14.21
-      },
-      {
-        "station": "pancevacki most",
-        "time": 14.24
-      },
-      {
-        "station": "krnjaca most",
         "time": 14.28
       },
       {
-        "station": "krnjaca ukr",
+        "station": "vukov spomenik",
         "time": 14.31
       },
       {
-        "station": "sebes",
+        "station": "pancevacki most",
         "time": 14.34
       },
       {
-        "station": "ovca",
+        "station": "krnjaca most",
         "time": 14.37
-      }
-    ]
-  },
-  "8322": {
-    "id": 8322,
-    "directionId": 1,
-    "serviceFrequency": "ed",
-    "itinerary": [
-      {
-        "station": "ovca",
-        "time": 15
-      },
-      {
-        "station": "sebes",
-        "time": 15.04
       },
       {
         "station": "krnjaca ukr",
-        "time": 15.08
+        "time": 14.4
       },
       {
-        "station": "krnjaca most",
-        "time": 15.1
+        "station": "sebes",
+        "time": 14.42
       },
       {
-        "station": "pancevacki most",
-        "time": 15.15
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 15.18
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 15.21
-      },
-      {
-        "station": "rakovica",
-        "time": 15.3
-      },
-      {
-        "station": "knezevac",
-        "time": 15.33
-      },
-      {
-        "station": "kijevo",
-        "time": 15.35
-      },
-      {
-        "station": "resnik",
-        "time": 15.38
+        "station": "ovca",
+        "time": 14.45
       }
     ]
   },
@@ -5479,47 +5024,47 @@
     "itinerary": [
       {
         "station": "resnik",
-        "time": 14.2
+        "time": 14.3
       },
       {
         "station": "kijevo",
-        "time": 14.23
+        "time": 14.33
       },
       {
         "station": "knezevac",
-        "time": 14.25
+        "time": 14.35
       },
       {
         "station": "rakovica",
-        "time": 14.29
+        "time": 14.4
       },
       {
         "station": "karadjordjev park",
-        "time": 14.37
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 14.41
-      },
-      {
-        "station": "pancevacki most",
-        "time": 14.44
-      },
-      {
-        "station": "krnjaca most",
         "time": 14.48
       },
       {
-        "station": "krnjaca ukr",
+        "station": "vukov spomenik",
         "time": 14.51
       },
       {
-        "station": "sebes",
+        "station": "pancevacki most",
         "time": 14.54
       },
       {
-        "station": "ovca",
+        "station": "krnjaca most",
         "time": 14.57
+      },
+      {
+        "station": "krnjaca ukr",
+        "time": 15
+      },
+      {
+        "station": "sebes",
+        "time": 15.02
+      },
+      {
+        "station": "ovca",
+        "time": 15.05
       }
     ]
   },
@@ -5530,47 +5075,47 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 16.3
+        "time": 16.36
       },
       {
         "station": "sebes",
-        "time": 16.34
+        "time": 16.39
       },
       {
         "station": "krnjaca ukr",
-        "time": 16.38
+        "time": 16.42
       },
       {
         "station": "krnjaca most",
-        "time": 16.4
-      },
-      {
-        "station": "pancevacki most",
         "time": 16.45
       },
       {
+        "station": "pancevacki most",
+        "time": 16.49
+      },
+      {
         "station": "vukov spomenik",
-        "time": 16.48
+        "time": 16.52
       },
       {
         "station": "karadjordjev park",
-        "time": 16.51
+        "time": 16.55
       },
       {
         "station": "rakovica",
-        "time": 17
-      },
-      {
-        "station": "knezevac",
-        "time": 17.03
-      },
-      {
-        "station": "kijevo",
         "time": 17.05
       },
       {
+        "station": "knezevac",
+        "time": 17.09
+      },
+      {
+        "station": "kijevo",
+        "time": 17.11
+      },
+      {
         "station": "resnik",
-        "time": 17.08
+        "time": 17.14
       }
     ]
   },
@@ -5581,47 +5126,47 @@
     "itinerary": [
       {
         "station": "resnik",
-        "time": 15
+        "time": 15.15
       },
       {
         "station": "kijevo",
-        "time": 15.03
+        "time": 15.18
       },
       {
         "station": "knezevac",
-        "time": 15.05
+        "time": 15.2
       },
       {
         "station": "rakovica",
-        "time": 15.09
+        "time": 15.25
       },
       {
         "station": "karadjordjev park",
-        "time": 15.17
+        "time": 15.33
       },
       {
         "station": "vukov spomenik",
-        "time": 15.21
+        "time": 15.36
       },
       {
         "station": "pancevacki most",
-        "time": 15.24
+        "time": 15.39
       },
       {
         "station": "krnjaca most",
-        "time": 15.28
+        "time": 15.42
       },
       {
         "station": "krnjaca ukr",
-        "time": 15.31
+        "time": 15.45
       },
       {
         "station": "sebes",
-        "time": 15.34
+        "time": 15.47
       },
       {
         "station": "ovca",
-        "time": 15.37
+        "time": 15.5
       }
     ]
   },
@@ -5636,31 +5181,31 @@
       },
       {
         "station": "sebes",
-        "time": 17.34
+        "time": 17.33
       },
       {
         "station": "krnjaca ukr",
-        "time": 17.38
+        "time": 17.36
       },
       {
         "station": "krnjaca most",
-        "time": 17.4
+        "time": 17.39
       },
       {
         "station": "pancevacki most",
-        "time": 17.45
+        "time": 17.43
       },
       {
         "station": "vukov spomenik",
-        "time": 17.48
+        "time": 17.46
       },
       {
         "station": "karadjordjev park",
-        "time": 17.51
+        "time": 17.49
       },
       {
         "station": "rakovica",
-        "time": 18
+        "time": 17.59
       },
       {
         "station": "knezevac",
@@ -5695,11 +5240,11 @@
       },
       {
         "station": "rakovica",
-        "time": 15.39
+        "time": 15.4
       },
       {
         "station": "karadjordjev park",
-        "time": 15.47
+        "time": 15.48
       },
       {
         "station": "vukov spomenik",
@@ -5711,223 +5256,172 @@
       },
       {
         "station": "krnjaca most",
-        "time": 15.58
+        "time": 15.57
       },
       {
         "station": "krnjaca ukr",
-        "time": 16.01
+        "time": 16
       },
       {
         "station": "sebes",
-        "time": 16.04
+        "time": 16.02
       },
       {
         "station": "ovca",
-        "time": 16.07
+        "time": 16.05
       }
     ]
   },
   "8328": {
     "id": 8328,
     "directionId": 1,
-    "serviceFrequency": "ed",
+    "serviceFrequency": "wd",
     "itinerary": [
       {
         "station": "ovca",
-        "time": 18.1
+        "time": 18.05
       },
       {
         "station": "sebes",
+        "time": 18.08
+      },
+      {
+        "station": "krnjaca ukr",
+        "time": 18.11
+      },
+      {
+        "station": "krnjaca most",
         "time": 18.14
       },
       {
-        "station": "krnjaca ukr",
+        "station": "pancevacki most",
         "time": 18.18
       },
       {
-        "station": "krnjaca most",
-        "time": 18.2
-      },
-      {
-        "station": "pancevacki most",
-        "time": 18.25
-      },
-      {
         "station": "vukov spomenik",
-        "time": 18.28
+        "time": 18.21
       },
       {
         "station": "karadjordjev park",
-        "time": 18.31
+        "time": 18.24
       },
       {
         "station": "rakovica",
+        "time": 18.34
+      },
+      {
+        "station": "knezevac",
+        "time": 18.38
+      },
+      {
+        "station": "kijevo",
         "time": 18.4
       },
       {
-        "station": "knezevac",
+        "station": "resnik",
         "time": 18.43
-      },
-      {
-        "station": "kijevo",
-        "time": 18.45
-      },
-      {
-        "station": "resnik",
-        "time": 18.48
-      }
-    ]
-  },
-  "8329": {
-    "id": 8329,
-    "directionId": 2,
-    "serviceFrequency": "ed",
-    "itinerary": [
-      {
-        "station": "resnik",
-        "time": 16.3
-      },
-      {
-        "station": "kijevo",
-        "time": 16.33
-      },
-      {
-        "station": "knezevac",
-        "time": 16.35
-      },
-      {
-        "station": "rakovica",
-        "time": 16.39
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 16.47
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 16.51
-      },
-      {
-        "station": "pancevacki most",
-        "time": 16.54
-      },
-      {
-        "station": "krnjaca most",
-        "time": 16.58
-      },
-      {
-        "station": "krnjaca ukr",
-        "time": 17.01
-      },
-      {
-        "station": "sebes",
-        "time": 17.04
-      },
-      {
-        "station": "ovca",
-        "time": 17.07
       }
     ]
   },
   "8331": {
     "id": 8331,
     "directionId": 2,
-    "serviceFrequency": "ed",
+    "serviceFrequency": "wd",
     "itinerary": [
       {
         "station": "resnik",
-        "time": 17
-      },
-      {
-        "station": "kijevo",
-        "time": 17.03
-      },
-      {
-        "station": "knezevac",
         "time": 17.05
       },
       {
+        "station": "kijevo",
+        "time": 17.08
+      },
+      {
+        "station": "knezevac",
+        "time": 17.1
+      },
+      {
         "station": "rakovica",
-        "time": 17.09
+        "time": 17.15
       },
       {
         "station": "karadjordjev park",
-        "time": 17.17
+        "time": 17.23
       },
       {
         "station": "vukov spomenik",
-        "time": 17.21
+        "time": 17.26
       },
       {
         "station": "pancevacki most",
-        "time": 17.24
+        "time": 17.29
       },
       {
         "station": "krnjaca most",
-        "time": 17.28
+        "time": 17.32
       },
       {
         "station": "krnjaca ukr",
-        "time": 17.31
+        "time": 17.35
       },
       {
         "station": "sebes",
-        "time": 17.34
+        "time": 17.37
       },
       {
         "station": "ovca",
-        "time": 17.37
+        "time": 17.4
       }
     ]
   },
   "8332": {
     "id": 8332,
     "directionId": 1,
-    "serviceFrequency": "ed",
+    "serviceFrequency": "wd",
     "itinerary": [
       {
         "station": "ovca",
-        "time": 19
+        "time": 19.05
       },
       {
         "station": "sebes",
-        "time": 19.04
-      },
-      {
-        "station": "krnjaca ukr",
         "time": 19.08
       },
       {
+        "station": "krnjaca ukr",
+        "time": 19.11
+      },
+      {
         "station": "krnjaca most",
-        "time": 19.1
+        "time": 19.14
       },
       {
         "station": "pancevacki most",
-        "time": 19.15
-      },
-      {
-        "station": "vukov spomenik",
         "time": 19.18
       },
       {
-        "station": "karadjordjev park",
+        "station": "vukov spomenik",
         "time": 19.21
       },
       {
+        "station": "karadjordjev park",
+        "time": 19.24
+      },
+      {
         "station": "rakovica",
-        "time": 19.3
+        "time": 19.34
       },
       {
         "station": "knezevac",
-        "time": 19.33
+        "time": 19.38
       },
       {
         "station": "kijevo",
-        "time": 19.35
+        "time": 19.4
       },
       {
         "station": "resnik",
-        "time": 19.38
+        "time": 19.43
       }
     ]
   },
@@ -5950,11 +5444,11 @@
       },
       {
         "station": "rakovica",
-        "time": 17.39
+        "time": 17.4
       },
       {
         "station": "karadjordjev park",
-        "time": 17.47
+        "time": 17.48
       },
       {
         "station": "vukov spomenik",
@@ -5966,19 +5460,19 @@
       },
       {
         "station": "krnjaca most",
-        "time": 17.58
+        "time": 17.57
       },
       {
         "station": "krnjaca ukr",
-        "time": 18.01
+        "time": 18
       },
       {
         "station": "sebes",
-        "time": 18.04
+        "time": 18.02
       },
       {
         "station": "ovca",
-        "time": 18.07
+        "time": 18.05
       }
     ]
   },
@@ -5989,47 +5483,47 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 19.5
-      },
-      {
-        "station": "sebes",
-        "time": 19.54
-      },
-      {
-        "station": "krnjaca ukr",
         "time": 19.58
       },
       {
+        "station": "sebes",
+        "time": 20.01
+      },
+      {
+        "station": "krnjaca ukr",
+        "time": 20.04
+      },
+      {
         "station": "krnjaca most",
-        "time": 20
+        "time": 20.07
       },
       {
         "station": "pancevacki most",
-        "time": 20.05
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 20.08
-      },
-      {
-        "station": "karadjordjev park",
         "time": 20.11
       },
       {
+        "station": "vukov spomenik",
+        "time": 20.14
+      },
+      {
+        "station": "karadjordjev park",
+        "time": 20.17
+      },
+      {
         "station": "rakovica",
-        "time": 20.2
+        "time": 20.27
       },
       {
         "station": "knezevac",
-        "time": 20.23
+        "time": 20.31
       },
       {
         "station": "kijevo",
-        "time": 20.25
+        "time": 20.33
       },
       {
         "station": "resnik",
-        "time": 20.28
+        "time": 20.36
       }
     ]
   },
@@ -6040,47 +5534,47 @@
     "itinerary": [
       {
         "station": "resnik",
-        "time": 18.3
+        "time": 18.45
       },
       {
         "station": "kijevo",
-        "time": 18.33
+        "time": 18.48
       },
       {
         "station": "knezevac",
-        "time": 18.35
+        "time": 18.5
       },
       {
         "station": "rakovica",
-        "time": 18.39
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 18.47
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 18.51
-      },
-      {
-        "station": "pancevacki most",
         "time": 18.54
       },
       {
+        "station": "karadjordjev park",
+        "time": 19.03
+      },
+      {
+        "station": "vukov spomenik",
+        "time": 19.06
+      },
+      {
+        "station": "pancevacki most",
+        "time": 19.09
+      },
+      {
         "station": "krnjaca most",
-        "time": 18.58
+        "time": 19.12
       },
       {
         "station": "krnjaca ukr",
-        "time": 19.01
+        "time": 19.15
       },
       {
         "station": "sebes",
-        "time": 19.04
+        "time": 19.17
       },
       {
         "station": "ovca",
-        "time": 19.07
+        "time": 19.2
       }
     ]
   },
@@ -6091,47 +5585,47 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 20.3
+        "time": 20.2
       },
       {
         "station": "sebes",
-        "time": 20.34
+        "time": 20.23
       },
       {
         "station": "krnjaca ukr",
-        "time": 20.38
+        "time": 20.27
       },
       {
         "station": "krnjaca most",
-        "time": 20.4
+        "time": 20.29
       },
       {
         "station": "pancevacki most",
-        "time": 20.45
+        "time": 20.33
       },
       {
         "station": "vukov spomenik",
-        "time": 20.48
+        "time": 20.36
       },
       {
         "station": "karadjordjev park",
-        "time": 20.51
+        "time": 20.39
       },
       {
         "station": "rakovica",
-        "time": 21
+        "time": 20.5
       },
       {
         "station": "knezevac",
-        "time": 21.03
+        "time": 20.53
       },
       {
         "station": "kijevo",
-        "time": 21.05
+        "time": 20.55
       },
       {
         "station": "resnik",
-        "time": 21.08
+        "time": 20.58
       }
     ]
   },
@@ -6142,47 +5636,47 @@
     "itinerary": [
       {
         "station": "resnik",
-        "time": 21
+        "time": 21.1
       },
       {
         "station": "kijevo",
-        "time": 21.03
+        "time": 21.13
       },
       {
         "station": "knezevac",
-        "time": 21.05
+        "time": 21.15
       },
       {
         "station": "rakovica",
-        "time": 21.09
+        "time": 21.2
       },
       {
         "station": "karadjordjev park",
-        "time": 21.17
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 21.21
-      },
-      {
-        "station": "pancevacki most",
-        "time": 21.24
-      },
-      {
-        "station": "krnjaca most",
         "time": 21.28
       },
       {
-        "station": "krnjaca ukr",
+        "station": "vukov spomenik",
         "time": 21.31
       },
       {
-        "station": "sebes",
+        "station": "pancevacki most",
         "time": 21.34
       },
       {
-        "station": "ovca",
+        "station": "krnjaca most",
         "time": 21.37
+      },
+      {
+        "station": "krnjaca ukr",
+        "time": 21.4
+      },
+      {
+        "station": "sebes",
+        "time": 21.42
+      },
+      {
+        "station": "ovca",
+        "time": 21.45
       }
     ]
   },
@@ -6193,98 +5687,98 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 22
+        "time": 22.2
       },
       {
         "station": "sebes",
-        "time": 22.04
+        "time": 22.23
       },
       {
         "station": "krnjaca ukr",
-        "time": 22.08
+        "time": 22.26
       },
       {
         "station": "krnjaca most",
-        "time": 22.1
+        "time": 22.29
       },
       {
         "station": "pancevacki most",
-        "time": 22.15
-      },
-      {
-        "station": "vukov spomenik",
-        "time": 22.18
-      },
-      {
-        "station": "karadjordjev park",
-        "time": 22.21
-      },
-      {
-        "station": "rakovica",
-        "time": 22.3
-      },
-      {
-        "station": "knezevac",
         "time": 22.33
       },
       {
+        "station": "vukov spomenik",
+        "time": 22.36
+      },
+      {
+        "station": "karadjordjev park",
+        "time": 22.39
+      },
+      {
+        "station": "rakovica",
+        "time": 22.49
+      },
+      {
+        "station": "knezevac",
+        "time": 22.53
+      },
+      {
         "station": "kijevo",
-        "time": 22.35
+        "time": 22.55
       },
       {
         "station": "resnik",
-        "time": 22.38
+        "time": 22.58
       }
     ]
   },
   "8339": {
     "id": 8339,
     "directionId": 2,
-    "serviceFrequency": "ed",
+    "serviceFrequency": "wd",
     "itinerary": [
       {
         "station": "resnik",
-        "time": 21.4
+        "time": 21.36
       },
       {
         "station": "kijevo",
-        "time": 21.43
+        "time": 21.39
       },
       {
         "station": "knezevac",
-        "time": 21.45
+        "time": 21.41
       },
       {
         "station": "rakovica",
-        "time": 21.49
+        "time": 21.46
       },
       {
         "station": "karadjordjev park",
-        "time": 21.57
+        "time": 21.54
       },
       {
         "station": "vukov spomenik",
-        "time": 22.01
+        "time": 21.57
       },
       {
         "station": "pancevacki most",
-        "time": 22.04
+        "time": 22
       },
       {
         "station": "krnjaca most",
-        "time": 22.08
+        "time": 22.03
       },
       {
         "station": "krnjaca ukr",
-        "time": 22.11
+        "time": 22.06
       },
       {
         "station": "sebes",
-        "time": 22.14
+        "time": 22.08
       },
       {
         "station": "ovca",
-        "time": 22.17
+        "time": 22.11
       }
     ]
   },
@@ -6295,35 +5789,35 @@
     "itinerary": [
       {
         "station": "ovca",
-        "time": 22.35
+        "time": 22.26
       },
       {
         "station": "sebes",
-        "time": 22.39
+        "time": 22.29
       },
       {
         "station": "krnjaca ukr",
-        "time": 22.43
+        "time": 22.32
       },
       {
         "station": "krnjaca most",
-        "time": 22.45
+        "time": 22.35
       },
       {
         "station": "pancevacki most",
-        "time": 22.51
+        "time": 22.39
       },
       {
         "station": "vukov spomenik",
-        "time": 22.54
+        "time": 22.43
       },
       {
         "station": "karadjordjev park",
-        "time": 22.57
+        "time": 22.46
       },
       {
-        "station": "beograd centar",
-        "time": 23.01
+        "station": "zemun",
+        "time": 23
       }
     ]
   }

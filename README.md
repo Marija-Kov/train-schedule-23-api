@@ -113,3 +113,12 @@ Accepted time format is `hh.mm` where:
 
 - `hh` is a two-character numeric string 00-23 inclusive;
 - `mm` is a two-character numeric string 00-59 inclusive.
+
+#### Schedule Update Checklist <a name = "updateChecklist">
+
+- update the pdf source link
+- copy data from the new pdf for each route - fix any data format inconsistencies manually (e.g. time format delimiters)
+- update the year variable and holiday dates
+- update data shaper functions if the format of the data has changed
+- run runShapeData.ts
+- update tests
